@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ford-transit-trail-deadline@claimwell
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Claim deadline: Ford Transit Trail vans (2023–2024 tire clearance
+ ) settlement
+TRANSP:TRANSPARENT
+DESCRIPTION:File on the official site: https://www.fordtransittrailsettleme
+ nt.com/\n\nConfirm the date on the official settlement site\; it can chang
+ e. Added from Classback\, an independent guide.
+URL:https://www.fordtransittrailsettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Ford Transit Trail vans (2023–2024 tire clear
+ ance) settlement
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Ford Transit Trail vans (2023–2024 tire clear
+ ance) settlement
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

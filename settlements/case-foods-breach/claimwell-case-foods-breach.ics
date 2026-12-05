@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:case-foods-breach-deadline@claimwell
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Claim deadline: Case Foods October 2024 data breach settlement
+TRANSP:TRANSPARENT
+DESCRIPTION:File on the official site: https://cfisettlement.com/\n\nConfir
+ m the date on the official settlement site\; it can change. Added from Cla
+ ssback\, an independent guide.
+URL:https://cfisettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Case Foods October 2024 data breach settlement
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Case Foods October 2024 data breach settlement
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

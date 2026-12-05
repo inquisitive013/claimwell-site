@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:natera-billing-deadline@claimwell
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Claim deadline: Natera Panorama and Horizon genetic test billing se
+ ttlement
+TRANSP:TRANSPARENT
+DESCRIPTION:File on the official site: https://www.geneticscreeningtestsett
+ lement.com/\n\nConfirm the date on the official settlement site\; it can c
+ hange. Added from Classback\, an independent guide.
+URL:https://www.geneticscreeningtestsettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Natera Panorama and Horizon genetic test billin
+ g settlement
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Natera Panorama and Horizon genetic test billin
+ g settlement
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

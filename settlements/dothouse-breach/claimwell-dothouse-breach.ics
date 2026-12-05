@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dothouse-breach-deadline@claimwell
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Claim deadline: DotHouse Health patient data incident (2022) settle
+ ment
+TRANSP:TRANSPARENT
+DESCRIPTION:File on the official site: https://www.dothousedatasettlement.c
+ om/\n\nConfirm the date on the official settlement site\; it can change. A
+ dded from Classback\, an independent guide.
+URL:https://www.dothousedatasettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: DotHouse Health patient data incident (2022) se
+ ttlement
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: DotHouse Health patient data incident (2022) se
+ ttlement
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

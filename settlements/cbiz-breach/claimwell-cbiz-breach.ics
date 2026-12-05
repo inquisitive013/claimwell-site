@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cbiz-breach-deadline@claimwell
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Claim deadline: CBIZ Benefits & Insurance Services data breach sett
+ lement
+TRANSP:TRANSPARENT
+DESCRIPTION:File on the official site: https://cbizdatabreachsettlement.com
+ /\n\nConfirm the date on the official settlement site\; it can change. Add
+ ed from Classback\, an independent guide.
+URL:https://cbizdatabreachsettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: CBIZ Benefits & Insurance Services data breach 
+ settlement
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: CBIZ Benefits & Insurance Services data breach 
+ settlement
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

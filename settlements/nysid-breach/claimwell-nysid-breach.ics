@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nysid-breach-deadline@claimwell
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Claim deadline: New York School of Interior Design (NYSID) 2023 dat
+ a breach settlement
+TRANSP:TRANSPARENT
+DESCRIPTION:File on the official site: https://nysiddatasettlement.com/\n\n
+ Confirm the date on the official settlement site\; it can change. Added fr
+ om Classback\, an independent guide.
+URL:https://nysiddatasettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: New York School of Interior Design (NYSID) 2023
+  data breach settlement
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: New York School of Interior Design (NYSID) 2023
+  data breach settlement
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

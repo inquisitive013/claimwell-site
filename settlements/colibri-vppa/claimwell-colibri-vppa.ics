@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:colibri-vppa-deadline@claimwell
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Claim deadline: Colibri Group online course websites video privacy 
+ (McKissock\, Elite Learning\, Colibri Real Estate) settlement
+TRANSP:TRANSPARENT
+DESCRIPTION:File on the official site: https://www.cgvppaclassactionsettlem
+ ent.com/\n\nConfirm the date on the official settlement site\; it can chan
+ ge. Added from Classback\, an independent guide.
+URL:https://www.cgvppaclassactionsettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Colibri Group online course websites video priv
+ acy (McKissock\, Elite Learning\, Colibri Real Estate) settlement
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Colibri Group online course websites video priv
+ acy (McKissock\, Elite Learning\, Colibri Real Estate) settlement
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

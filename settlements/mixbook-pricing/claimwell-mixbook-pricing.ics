@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mixbook-pricing-deadline@claimwell
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Claim deadline: Mixbook discount pricing on mixbook.com (CA\, OR\, 
+ WA buyers) settlement
+TRANSP:TRANSPARENT
+DESCRIPTION:File on the official site: https://mbpricingsettlement.com/\n\n
+ Confirm the date on the official settlement site\; it can change. Added fr
+ om Classback\, an independent guide.
+URL:https://mbpricingsettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Mixbook discount pricing on mixbook.com (CA\, O
+ R\, WA buyers) settlement
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Mixbook discount pricing on mixbook.com (CA\, O
+ R\, WA buyers) settlement
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

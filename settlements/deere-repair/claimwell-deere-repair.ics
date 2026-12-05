@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:deere-repair-deadline@claimwell
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Claim deadline: John Deere farm equipment dealer repairs settlement
+TRANSP:TRANSPARENT
+DESCRIPTION:File on the official site: https://www.deererepairsettlement.co
+ m/\n\nConfirm the date on the official settlement site\; it can change. Ad
+ ded from Classback\, an independent guide.
+URL:https://www.deererepairsettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: John Deere farm equipment dealer repairs settle
+ ment
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: John Deere farm equipment dealer repairs settle
+ ment
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

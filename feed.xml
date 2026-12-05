@@ -1,0 +1,436 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Classback: class action settlements open for claims</title>
+  <link href="https://getclassback.com/"/>
+  <link rel="self" href="https://getclassback.com/feed.xml"/>
+  <id>https://getclassback.com/</id>
+  <updated>2026-12-04T00:00:00Z</updated>
+  <author><name>Classback</name></author>
+  <entry>
+    <title>ATM surcharges at nonbank ATMs (Visa and Mastercard) settlement</title>
+    <link href="https://getclassback.com/settlements/atm-surcharge/"/>
+    <id>https://getclassback.com/settlements/atm-surcharge/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Based on fees claimed; not set. Deadline February 10, 2027. Easy: no receipts needed.</summary>
+  </entry>
+  <entry>
+    <title>Bank of America debit card and ATM disputes settlement</title>
+    <link href="https://getclassback.com/settlements/bofa-efta/"/>
+    <id>https://getclassback.com/settlements/bofa-efta/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Equal share; amount not set. Deadline December 11, 2026. Moderate: some details needed.</summary>
+  </entry>
+  <entry>
+    <title>Bigelow Tea &quot;Manufactured in the USA&quot; label (California) settlement</title>
+    <link href="https://getclassback.com/settlements/bigelow-tea/"/>
+    <id>https://getclassback.com/settlements/bigelow-tea/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Up to $10, or $20 with receipts; more if few claim. Deadline February 8, 2027. Easy: no receipts needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Bigfork Valley Hospital data breach (November 2024) settlement</title>
+    <link href="https://getclassback.com/settlements/bigfork-valley-breach/"/>
+    <id>https://getclassback.com/settlements/bigfork-valley-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Up to $80 for time; up to $2,000 with proof. Deadline February 1, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Blue Ridge Rural Water Company data breach (July 2024) settlement</title>
+    <link href="https://getclassback.com/settlements/blue-ridge-water-breach/"/>
+    <id>https://getclassback.com/settlements/blue-ridge-water-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>$50, or up to $2,500 with documented losses. Deadline January 14, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Case Foods October 2024 data breach settlement</title>
+    <link href="https://getclassback.com/settlements/case-foods-breach/"/>
+    <id>https://getclassback.com/settlements/case-foods-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>$45, or up to $2,000 with documented losses. Deadline January 17, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>CBIZ Benefits &amp; Insurance Services data breach settlement</title>
+    <link href="https://getclassback.com/settlements/cbiz-breach/"/>
+    <id>https://getclassback.com/settlements/cbiz-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>About $100, plus up to $5,000 in documented losses. Deadline December 24, 2026. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Colibri Group online course websites video privacy (McKissock, Elite Learning, Colibri Real Estate) settlement</title>
+    <link href="https://getclassback.com/settlements/colibri-vppa/"/>
+    <id>https://getclassback.com/settlements/colibri-vppa/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>About $51 to $102 each (estimate). Deadline March 12, 2027. Moderate: some details needed.</summary>
+  </entry>
+  <entry>
+    <title>Columbia University data breach (May 2025) settlement</title>
+    <link href="https://getclassback.com/settlements/columbia-breach/"/>
+    <id>https://getclassback.com/settlements/columbia-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Up to $8,500 with loss proof, or a cash share. Deadline January 21, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Crestwyn Behavioral Health data breach (January 2024) settlement</title>
+    <link href="https://getclassback.com/settlements/crestwyn-breach/"/>
+    <id>https://getclassback.com/settlements/crestwyn-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>$40, or up to $4,000 with documented losses. Deadline March 16, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>DotHouse Health patient data incident (2022) settlement</title>
+    <link href="https://getclassback.com/settlements/dothouse-breach/"/>
+    <id>https://getclassback.com/settlements/dothouse-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>About $40, or up to $2,000 with proof of losses. Deadline January 29, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>ECSI student loan servicer website breach (2023–2024) settlement</title>
+    <link href="https://getclassback.com/settlements/ecsi-breach/"/>
+    <id>https://getclassback.com/settlements/ecsi-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>About $100, or up to $5,000 with proof of losses. Deadline December 21, 2026. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>ExpressVPN subscription auto-renewals (California) settlement</title>
+    <link href="https://getclassback.com/settlements/expressvpn-renewal/"/>
+    <id>https://getclassback.com/settlements/expressvpn-renewal/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Up to 2x your charges; depends on claims. Deadline January 12, 2027. Moderate: some details needed.</summary>
+  </entry>
+  <entry>
+    <title>Gateway Community Services data breach (April 2025) settlement</title>
+    <link href="https://getclassback.com/settlements/gateway-community-breach/"/>
+    <id>https://getclassback.com/settlements/gateway-community-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>About $75, or up to $5,000 with proof of losses. Deadline January 25, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>GoodRx health information privacy settlement</title>
+    <link href="https://getclassback.com/settlements/goodrx/"/>
+    <id>https://getclassback.com/settlements/goodrx/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Equal share; amount not set. Deadline December 29, 2026. Easy: no receipts needed.</summary>
+  </entry>
+  <entry>
+    <title>Heritage Holdings L.P. data breach (September 2025) settlement</title>
+    <link href="https://getclassback.com/settlements/heritage-holdings-breach/"/>
+    <id>https://getclassback.com/settlements/heritage-holdings-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>About $45, or up to $5,000 with documented losses. Deadline February 16, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Hyundai and Kia airbag control units settlement</title>
+    <link href="https://getclassback.com/settlements/hyundai-kia-acu/"/>
+    <id>https://getclassback.com/settlements/hyundai-kia-acu/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Up to $350 (recalled) or $150. Deadline April 8, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>John Deere farm equipment dealer repairs settlement</title>
+    <link href="https://getclassback.com/settlements/deere-repair/"/>
+    <id>https://getclassback.com/settlements/deere-repair/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Share of $99M fund; amount not set. Deadline December 31, 2026. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Kroger pharmacy prescription pricing settlement</title>
+    <link href="https://getclassback.com/settlements/kroger-rx/"/>
+    <id>https://getclassback.com/settlements/kroger-rx/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Share based on amount paid; not set. Deadline December 21, 2026. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Lakeside Pediatric &amp; Adolescent Medicine data breach (Idaho, October 2024) settlement</title>
+    <link href="https://getclassback.com/settlements/lakeside-pediatric-breach/"/>
+    <id>https://getclassback.com/settlements/lakeside-pediatric-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Equal share, or up to $2,500 in documented losses. Deadline January 28, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Lowe Engineers data incident (December 2024 cyberattack) settlement</title>
+    <link href="https://getclassback.com/settlements/lowe-engineers-breach/"/>
+    <id>https://getclassback.com/settlements/lowe-engineers-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>$50, or up to $5,500 in documented losses. Deadline January 13, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Merrill Edge retirement account cash sweep settlement</title>
+    <link href="https://getclassback.com/settlements/merrill-edge-sweep/"/>
+    <id>https://getclassback.com/settlements/merrill-edge-sweep/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Based on your balance; not set. Paid automatically. Easy: no receipts needed.</summary>
+  </entry>
+  <entry>
+    <title>Millcreek Pediatrics patient data breach (February 2025) settlement</title>
+    <link href="https://getclassback.com/settlements/millcreek-pediatrics-breach/"/>
+    <id>https://getclassback.com/settlements/millcreek-pediatrics-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>About $50, or up to $5,000 with proof of losses. Deadline February 8, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Mixbook discount pricing on mixbook.com (CA, OR, WA buyers) settlement</title>
+    <link href="https://getclassback.com/settlements/mixbook-pricing/"/>
+    <id>https://getclassback.com/settlements/mixbook-pricing/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>$12 cash with a claim, or $12 credit automatically. Deadline December 28, 2026. Moderate: some details needed.</summary>
+  </entry>
+  <entry>
+    <title>New York School of Interior Design (NYSID) 2023 data breach settlement</title>
+    <link href="https://getclassback.com/settlements/nysid-breach/"/>
+    <id>https://getclassback.com/settlements/nysid-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>$50 cash, or up to $5,000 with receipts. Deadline January 12, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Picis Clinical Solutions (Medstreaming) data breach settlement</title>
+    <link href="https://getclassback.com/settlements/picis-breach/"/>
+    <id>https://getclassback.com/settlements/picis-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>$20, or up to $2,500 with documented losses. Deadline January 19, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Quatrro Business Support Services data breach (November 2025) settlement</title>
+    <link href="https://getclassback.com/settlements/quatrro-breach/"/>
+    <id>https://getclassback.com/settlements/quatrro-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Equal cash share, or up to $3,000 with proof of losses. Deadline February 3, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Red Coats, Inc. May 2025 data incident settlement</title>
+    <link href="https://getclassback.com/settlements/red-coats-breach/"/>
+    <id>https://getclassback.com/settlements/red-coats-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Up to $100 for time, up to $5,000 with proof. Deadline January 7, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Renkim Corporation data breach (March 2025 cyberattack) settlement</title>
+    <link href="https://getclassback.com/settlements/renkim-breach/"/>
+    <id>https://getclassback.com/settlements/renkim-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>$40, or up to $4,000 with documented losses. Deadline January 13, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Riverside Resort &amp; Casino data incident (July 2024) settlement</title>
+    <link href="https://getclassback.com/settlements/riverside-casino-breach/"/>
+    <id>https://getclassback.com/settlements/riverside-casino-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>About $50 ($75 in CA), or up to $3,000 with proof. Deadline January 4, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>SeatGeek ticket fees for Nevada events settlement</title>
+    <link href="https://getclassback.com/settlements/seatgeek-nevada-fees/"/>
+    <id>https://getclassback.com/settlements/seatgeek-nevada-fees/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>About a share based on fees you paid; amount not set. Deadline January 5, 2027. Moderate: some details needed.</summary>
+  </entry>
+  <entry>
+    <title>Telmate / ViaPath prison communications services data incident (August 2020) settlement</title>
+    <link href="https://getclassback.com/settlements/telmate-breach/"/>
+    <id>https://getclassback.com/settlements/telmate-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Equal cash share, plus up to $5,000 for losses. Deadline December 21, 2026. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Tenet Healthcare website tracking settlement</title>
+    <link href="https://getclassback.com/settlements/tenet-pixel/"/>
+    <id>https://getclassback.com/settlements/tenet-pixel/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>$16. Deadline March 15, 2027. Moderate: some details needed.</summary>
+  </entry>
+  <entry>
+    <title>Warner Music Group online stores card data breach (2020) settlement</title>
+    <link href="https://getclassback.com/settlements/warner-music-breach/"/>
+    <id>https://getclassback.com/settlements/warner-music-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>About $50; about $100 for California residents. Deadline January 22, 2027. Moderate: some details needed.</summary>
+  </entry>
+  <entry>
+    <title>Winix True HEPA air purifiers and filters settlement</title>
+    <link href="https://getclassback.com/settlements/winix-hepa/"/>
+    <id>https://getclassback.com/settlements/winix-hepa/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>About $12 max per person; less if many claim. Deadline February 4, 2027. Moderate: some details needed.</summary>
+  </entry>
+  <entry>
+    <title>Woodloch Pines resort data breach (May 2024) settlement</title>
+    <link href="https://getclassback.com/settlements/woodloch-breach/"/>
+    <id>https://getclassback.com/settlements/woodloch-breach/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>$60, or up to $3,500 with documented losses. Deadline January 13, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Cornwell Quality Tools data incident (December 2024) settlement</title>
+    <link href="https://getclassback.com/settlements/cornwell-tools-breach/"/>
+    <id>https://getclassback.com/settlements/cornwell-tools-breach/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>$50, or up to $5,000 with documented losses. Deadline January 25, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Ford Transit Trail vans (2023–2024 tire clearance) settlement</title>
+    <link href="https://getclassback.com/settlements/ford-transit-trail/"/>
+    <id>https://getclassback.com/settlements/ford-transit-trail/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>$6,000 per van. Deadline January 15, 2027. Thorough: documents required.</summary>
+  </entry>
+  <entry>
+    <title>The Coffee Bean &amp; Tea Leaf 2024 data security incident settlement</title>
+    <link href="https://getclassback.com/settlements/coffee-bean-breach/"/>
+    <id>https://getclassback.com/settlements/coffee-bean-breach/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>About $25, +$75 in CA, or up to $5,000 with receipts. Deadline February 10, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Toyota airbag control units (Corolla, Avalon, Tacoma, Tundra, Sequoia) settlement</title>
+    <link href="https://getclassback.com/settlements/toyota-acu/"/>
+    <id>https://getclassback.com/settlements/toyota-acu/</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Up to $250 each, plus expense refunds. Deadline December 11, 2028. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Apartment rents and RealPage pricing software settlement</title>
+    <link href="https://getclassback.com/settlements/realpage-renters/"/>
+    <id>https://getclassback.com/settlements/realpage-renters/</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>Based on rent paid; not set. Deadline January 29, 2027. Thorough: documents required.</summary>
+  </entry>
+  <entry>
+    <title>Costa Del Mar sunglasses (Florida) settlement</title>
+    <link href="https://getclassback.com/settlements/costa-florida/"/>
+    <id>https://getclassback.com/settlements/costa-florida/</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>Share per pair; not set. Deadline January 11, 2027. Easy: no receipts needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>DaVita ransomware attack (April 2025) settlement</title>
+    <link href="https://getclassback.com/settlements/davita-breach/"/>
+    <id>https://getclassback.com/settlements/davita-breach/</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>About $50, plus up to $2,500 for documented losses. Deadline January 19, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>High 5 Casino social casino coins (Washington) settlement</title>
+    <link href="https://getclassback.com/settlements/high5-games/"/>
+    <id>https://getclassback.com/settlements/high5-games/</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>Based on coins bought; not set. Deadline January 4, 2027. Moderate: some details needed.</summary>
+  </entry>
+  <entry>
+    <title>Hyundai Sonata Plug-In Hybrid battery repair delays settlement</title>
+    <link href="https://getclassback.com/settlements/sonata-phev-battery/"/>
+    <id>https://getclassback.com/settlements/sonata-phev-battery/</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>About $10–$15 per day the car waited. Deadline December 28, 2026. Moderate: some details needed.</summary>
+  </entry>
+  <entry>
+    <title>K9 Advantix II and Advantage II flea and tick prices settlement</title>
+    <link href="https://getclassback.com/settlements/elanco-flea-tick/"/>
+    <id>https://getclassback.com/settlements/elanco-flea-tick/</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>About $10 per purchase; up to $40 without proof. Deadline February 25, 2027. Easy: no receipts needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Knott&#39;s Berry Farm and Great America ticket fees (California) settlement</title>
+    <link href="https://getclassback.com/settlements/knotts-great-america/"/>
+    <id>https://getclassback.com/settlements/knotts-great-america/</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>$8 cash (or an $8 credit if you do nothing). Deadline December 22, 2026. Moderate: some details needed.</summary>
+  </entry>
+  <entry>
+    <title>Prime Healthcare website tracking settlement</title>
+    <link href="https://getclassback.com/settlements/prime-pixel/"/>
+    <id>https://getclassback.com/settlements/prime-pixel/</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>$20. Deadline December 28, 2026. Moderate: some details needed.</summary>
+  </entry>
+  <entry>
+    <title>Progressive total-loss payouts (Colorado) settlement</title>
+    <link href="https://getclassback.com/settlements/progressive-co-total-loss/"/>
+    <id>https://getclassback.com/settlements/progressive-co-total-loss/</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>A share of your car&#39;s value; not set. Deadline February 5, 2027. Moderate: some details needed.</summary>
+  </entry>
+  <entry>
+    <title>TEC Power Grout tile grout (H.B. Fuller) settlement</title>
+    <link href="https://getclassback.com/settlements/power-grout/"/>
+    <id>https://getclassback.com/settlements/power-grout/</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>About 39% of repairs up to $75,000, or up to $250 for bags. Deadline April 29, 2027. Thorough: documents required.</summary>
+  </entry>
+  <entry>
+    <title>Thinkware dash cam night vision settlement</title>
+    <link href="https://getclassback.com/settlements/thinkware-dashcam/"/>
+    <id>https://getclassback.com/settlements/thinkware-dashcam/</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>Share of the fund; not set. Deadline December 14, 2026. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Vanilla gift card balance losses (California) settlement</title>
+    <link href="https://getclassback.com/settlements/vanilla-gift-card/"/>
+    <id>https://getclassback.com/settlements/vanilla-gift-card/</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>Up to $15 per card ($30 max) without proof; your full loss with proof. Deadline February 19, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>American Express prerecorded calls to wrong cell numbers settlement</title>
+    <link href="https://getclassback.com/settlements/amex-robocalls/"/>
+    <id>https://getclassback.com/settlements/amex-robocalls/</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>About $100 per number if half the class claims. Deadline January 21, 2027. Moderate: some details needed.</summary>
+  </entry>
+  <entry>
+    <title>Equifax credit scores (2022 coding issue) settlement</title>
+    <link href="https://getclassback.com/settlements/equifax-score/"/>
+    <id>https://getclassback.com/settlements/equifax-score/</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Estimated $95–$280. Deadline December 28, 2026. Moderate: some details needed.</summary>
+  </entry>
+  <entry>
+    <title>EyeCare Partners eye doctor data incident (2024–2025) settlement</title>
+    <link href="https://getclassback.com/settlements/eyecare-partners-breach/"/>
+    <id>https://getclassback.com/settlements/eyecare-partners-breach/</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>$50 flat, or up to $3,000 with receipts. Deadline January 26, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Johnson Controls 2023 data incident settlement</title>
+    <link href="https://getclassback.com/settlements/johnson-controls-breach/"/>
+    <id>https://getclassback.com/settlements/johnson-controls-breach/</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>About $50, or up to $5,000 with receipts. Deadline February 1, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Keurig K-Supreme coffee makers (power loss during descaling) settlement</title>
+    <link href="https://getclassback.com/settlements/keurig-k-supreme/"/>
+    <id>https://getclassback.com/settlements/keurig-k-supreme/</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>12-month extended warranty; no cash still open. Deadline September 30, 2027. Thorough: documents required.</summary>
+  </entry>
+  <entry>
+    <title>Natera Panorama and Horizon genetic test billing settlement</title>
+    <link href="https://getclassback.com/settlements/natera-billing/"/>
+    <id>https://getclassback.com/settlements/natera-billing/</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Share of fund; up to $50 if no payment on record. Deadline May 3, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>AMCA lab billing data breach (Sonic Healthcare, Clinical Pathology Laboratories, Austin Pathology) settlement</title>
+    <link href="https://getclassback.com/settlements/amca-sonic-breach/"/>
+    <id>https://getclassback.com/settlements/amca-sonic-breach/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>About $50, or up to $5,000 with receipts. Deadline January 4, 2027. Moderate: some details needed. Receipts can raise your payment.</summary>
+  </entry>
+  <entry>
+    <title>Generic prescription drug prices (state attorneys general consumer program) settlement</title>
+    <link href="https://getclassback.com/settlements/generic-drugs-ag/"/>
+    <id>https://getclassback.com/settlements/generic-drugs-ag/</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Equal or spending-based share; amount not set. Deadline March 8, 2027. Easy: no receipts needed.</summary>
+  </entry>
+  <entry>
+    <title>Apple iPhone AI features (Siri / Apple Intelligence) settlement</title>
+    <link href="https://getclassback.com/settlements/apple-intelligence/"/>
+    <id>https://getclassback.com/settlements/apple-intelligence/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>About $25 per iPhone; up to $95. Deadline December 21, 2026. Moderate: some details needed.</summary>
+  </entry>
+</feed>

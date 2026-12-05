@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:warner-music-breach-deadline@claimwell
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Claim deadline: Warner Music Group online stores card data breach (
+ 2020) settlement
+TRANSP:TRANSPARENT
+DESCRIPTION:File on the official site: https://www.wmgdatasettlement.com/\n
+ \nConfirm the date on the official settlement site\; it can change. Added 
+ from Classback\, an independent guide.
+URL:https://www.wmgdatasettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Warner Music Group online stores card data brea
+ ch (2020) settlement
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Warner Music Group online stores card data brea
+ ch (2020) settlement
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

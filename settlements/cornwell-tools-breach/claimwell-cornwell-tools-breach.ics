@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cornwell-tools-breach-deadline@claimwell
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Claim deadline: Cornwell Quality Tools data incident (December 2024
+ ) settlement
+TRANSP:TRANSPARENT
+DESCRIPTION:File on the official site: https://cqtcybersettlement.com/\n\nC
+ onfirm the date on the official settlement site\; it can change. Added fro
+ m Classback\, an independent guide.
+URL:https://cqtcybersettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Cornwell Quality Tools data incident (December 
+ 2024) settlement
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Cornwell Quality Tools data incident (December 
+ 2024) settlement
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

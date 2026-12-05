@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:red-coats-breach-deadline@claimwell
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Claim deadline: Red Coats\, Inc. May 2025 data incident settlement
+TRANSP:TRANSPARENT
+DESCRIPTION:File on the official site: https://redcoatssettlement.com/\n\nC
+ onfirm the date on the official settlement site\; it can change. Added fro
+ m Classback\, an independent guide.
+URL:https://redcoatssettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Red Coats\, Inc. May 2025 data incident settlem
+ ent
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Red Coats\, Inc. May 2025 data incident settlem
+ ent
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

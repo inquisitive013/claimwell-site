@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:generic-drugs-ag-deadline@claimwell
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Claim deadline: Generic prescription drug prices (state attorneys g
+ eneral consumer program) settlement
+TRANSP:TRANSPARENT
+DESCRIPTION:File on the official site: https://www.aggenericdrugs.com/\n\nC
+ onfirm the date on the official settlement site\; it can change. Added fro
+ m Classback\, an independent guide.
+URL:https://www.aggenericdrugs.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Generic prescription drug prices (state attorne
+ ys general consumer program) settlement
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Generic prescription drug prices (state attorne
+ ys general consumer program) settlement
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

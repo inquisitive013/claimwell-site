@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:seatgeek-nevada-fees-deadline@claimwell
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Claim deadline: SeatGeek ticket fees for Nevada events settlement
+TRANSP:TRANSPARENT
+DESCRIPTION:File on the official site: https://www.seatgeeknevadaclassactio
+ n.com/\n\nConfirm the date on the official settlement site\; it can change
+ . Added from Classback\, an independent guide.
+URL:https://www.seatgeeknevadaclassaction.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: SeatGeek ticket fees for Nevada events settleme
+ nt
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: SeatGeek ticket fees for Nevada events settleme
+ nt
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

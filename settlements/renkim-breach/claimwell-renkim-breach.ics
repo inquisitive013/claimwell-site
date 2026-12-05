@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:renkim-breach-deadline@claimwell
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Claim deadline: Renkim Corporation data breach (March 2025 cyberatt
+ ack) settlement
+TRANSP:TRANSPARENT
+DESCRIPTION:File on the official site: https://renkimdatasettlement.com/\n\
+ nConfirm the date on the official settlement site\; it can change. Added f
+ rom Classback\, an independent guide.
+URL:https://renkimdatasettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Renkim Corporation data breach (March 2025 cybe
+ rattack) settlement
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Renkim Corporation data breach (March 2025 cybe
+ rattack) settlement
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

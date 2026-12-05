@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:riverside-casino-breach-deadline@claimwell
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Claim deadline: Riverside Resort & Casino data incident (July 2024)
+  settlement
+TRANSP:TRANSPARENT
+DESCRIPTION:File on the official site: https://riversidedatasettlement.com/
+ \n\nConfirm the date on the official settlement site\; it can change. Adde
+ d from Classback\, an independent guide.
+URL:https://riversidedatasettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Riverside Resort & Casino data incident (July 2
+ 024) settlement
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Riverside Resort & Casino data incident (July 2
+ 024) settlement
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eyecare-partners-breach-deadline@claimwell
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Claim deadline: EyeCare Partners eye doctor data incident (2024–2
+ 025) settlement
+TRANSP:TRANSPARENT
+DESCRIPTION:File on the official site: https://www.eyecarepartnerssettlemen
+ t.com/\n\nConfirm the date on the official settlement site\; it can change
+ . Added from Classback\, an independent guide.
+URL:https://www.eyecarepartnerssettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: EyeCare Partners eye doctor data incident (2024
+ –2025) settlement
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: EyeCare Partners eye doctor data incident (2024
+ –2025) settlement
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

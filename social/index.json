@@ -1,0 +1,1530 @@
+{
+ "generated": "2026-12-05",
+ "note": "Captions may state only these facts. Don't say how or when a settlement was checked; each one's page at url shows that and where its facts came from. Link people to url.",
+ "settlements": [
+  {
+   "id": "bofa-efta",
+   "short": "Bank of America",
+   "name": "Bank of America debit card and ATM disputes",
+   "category": "Banking & credit",
+   "hook": "Did Bank of America deny a fraud claim you made on a debit card or ATM transaction?",
+   "headline": null,
+   "estText": "Equal share; amount not set",
+   "docs": "Needs the ID from your notice",
+   "minutes": 3,
+   "deadline": "2026-12-11",
+   "deadlineText": "Dec 11, 2026",
+   "who": "My claim was denied between May 2023 and Jul 2026",
+   "states": null,
+   "url": "https://getclassback.com/settlements/bofa-efta/",
+   "officialUrl": "https://www.eftabankingsettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/bofa-efta/card.png",
+    "story": "https://getclassback.com/social/bofa-efta/story.png",
+    "reel": "https://getclassback.com/social/bofa-efta/reel.mp4",
+    "cover": "https://getclassback.com/social/bofa-efta/cover.jpg"
+   }
+  },
+  {
+   "id": "thinkware-dashcam",
+   "short": "Thinkware dash cams",
+   "name": "Thinkware dash cam night vision",
+   "category": "Product",
+   "hook": "Did you buy a Thinkware dash cam between 2019 and 2024?",
+   "headline": null,
+   "estText": "Share of the fund; not set",
+   "docs": "Needs the model and rough purchase date",
+   "minutes": 5,
+   "deadline": "2026-12-14",
+   "deadlineText": "Dec 14, 2026",
+   "who": "X700, F200PRO, F70PRO, DC-M2-FG or DC-M2-FG-IR, bought 2019 to 2024",
+   "states": null,
+   "url": "https://getclassback.com/settlements/thinkware-dashcam/",
+   "officialUrl": "https://www.twcamerasettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/thinkware-dashcam/card.png",
+    "story": "https://getclassback.com/social/thinkware-dashcam/story.png",
+    "reel": "https://getclassback.com/social/thinkware-dashcam/reel.mp4",
+    "cover": "https://getclassback.com/social/thinkware-dashcam/cover.jpg"
+   }
+  },
+  {
+   "id": "apple-intelligence",
+   "short": "Apple iPhone 15 Pro / 16",
+   "name": "Apple iPhone AI features (Siri / Apple Intelligence)",
+   "category": "Product",
+   "hook": "Did you buy an iPhone 15 Pro, 15 Pro Max or any iPhone 16 between June 2024 and March 2025?",
+   "headline": "Up to $95",
+   "estText": "About $25 per iPhone; up to $95",
+   "docs": "Needs your iPhone serial number",
+   "minutes": 5,
+   "deadline": "2026-12-21",
+   "deadlineText": "Dec 21, 2026",
+   "who": "Bought in the U.S., Jun 2024 to Mar 2025",
+   "states": null,
+   "url": "https://getclassback.com/settlements/apple-intelligence/",
+   "officialUrl": "https://www.smartphoneaisettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/apple-intelligence/card.png",
+    "story": "https://getclassback.com/social/apple-intelligence/story.png",
+    "reel": "https://getclassback.com/social/apple-intelligence/reel.mp4",
+    "cover": "https://getclassback.com/social/apple-intelligence/cover.jpg"
+   }
+  },
+  {
+   "id": "ecsi-breach",
+   "short": "ECSI data breach",
+   "name": "ECSI student loan servicer website breach (2023–2024)",
+   "category": "Data breach",
+   "hook": "Did you get a notice, or otherwise learn, that your personal info may have been exposed in the ECSI (Educational Computer Systems) cyberattack?",
+   "headline": "Up to $5,000",
+   "estText": "About $100, or up to $5,000 with proof of losses",
+   "docs": "Needs the ID from your notice (online)",
+   "minutes": 5,
+   "deadline": "2026-12-21",
+   "deadlineText": "Dec 21, 2026",
+   "who": "Info potentially accessed Oct 2023–Feb 2024",
+   "states": null,
+   "url": "https://getclassback.com/settlements/ecsi-breach/",
+   "officialUrl": "https://www.datasettlementecsi.com/",
+   "media": {
+    "card": "https://getclassback.com/social/ecsi-breach/card.png",
+    "story": "https://getclassback.com/social/ecsi-breach/story.png",
+    "reel": "https://getclassback.com/social/ecsi-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/ecsi-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "kroger-rx",
+   "short": "Kroger pharmacy",
+   "name": "Kroger pharmacy prescription pricing",
+   "category": "Health care",
+   "hook": "Did you fill a prescription at Kroger or a Kroger-family pharmacy (like Ralphs, Fred Meyer or King Soopers) and pay with insurance?",
+   "headline": null,
+   "estText": "Share based on amount paid; not set",
+   "docs": "Estimate of what you paid; notice ID if sent",
+   "minutes": 10,
+   "deadline": "2026-12-21",
+   "deadlineText": "Dec 21, 2026",
+   "who": "Kroger or a Kroger-family pharmacy, using insurance",
+   "states": null,
+   "url": "https://getclassback.com/settlements/kroger-rx/",
+   "officialUrl": "https://www.krogersavingsclubsettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/kroger-rx/card.png",
+    "story": "https://getclassback.com/social/kroger-rx/story.png",
+    "reel": "https://getclassback.com/social/kroger-rx/reel.mp4",
+    "cover": "https://getclassback.com/social/kroger-rx/cover.jpg"
+   }
+  },
+  {
+   "id": "telmate-breach",
+   "short": "Telmate / ViaPath breach",
+   "name": "Telmate / ViaPath prison communications services data incident (August 2020)",
+   "category": "Data breach",
+   "hook": "Have you used a Telmate or ViaPath service like GettingOut, VisitNow or a jail phone account?",
+   "headline": null,
+   "estText": "Equal cash share, plus up to $5,000 for losses",
+   "docs": "Have the Class Member ID from your notice",
+   "minutes": 10,
+   "deadline": "2026-12-21",
+   "deadlineText": "Dec 21, 2026",
+   "who": "Information involved in the August 2020 incident",
+   "states": null,
+   "url": "https://getclassback.com/settlements/telmate-breach/",
+   "officialUrl": "https://www.telmatedatabreachsettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/telmate-breach/card.png",
+    "story": "https://getclassback.com/social/telmate-breach/story.png",
+    "reel": "https://getclassback.com/social/telmate-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/telmate-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "knotts-great-america",
+   "short": "Knott's / Great America (CA)",
+   "name": "Knott's Berry Farm and Great America ticket fees (California)",
+   "category": "Fees & billing",
+   "hook": "Did you buy Knott's or California's Great America tickets on their websites with a California billing address, 2020 to 2024?",
+   "headline": "$8",
+   "estText": "$8 cash (or an $8 credit if you do nothing)",
+   "docs": "Needs the ID from your notice",
+   "minutes": 2,
+   "deadline": "2026-12-22",
+   "deadlineText": "Dec 22, 2026",
+   "who": "Bought on knotts.com or cagreatamerica.com with a California billing ZIP, 2020 to 2024",
+   "states": [
+    "CA"
+   ],
+   "url": "https://getclassback.com/settlements/knotts-great-america/",
+   "officialUrl": "https://www.knottsgreatamericasettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/knotts-great-america/card.png",
+    "story": "https://getclassback.com/social/knotts-great-america/story.png",
+    "reel": "https://getclassback.com/social/knotts-great-america/reel.mp4",
+    "cover": "https://getclassback.com/social/knotts-great-america/cover.jpg"
+   }
+  },
+  {
+   "id": "cbiz-breach",
+   "short": "CBIZ data breach",
+   "name": "CBIZ Benefits & Insurance Services data breach",
+   "category": "Data breach",
+   "hook": "Did you get a letter from CBIZ, or a settlement postcard, about a CBIZ data breach?",
+   "headline": "Up to $5,000",
+   "estText": "About $100, plus up to $5,000 in documented losses",
+   "docs": "Needs the ID and PIN from your notice",
+   "minutes": 5,
+   "deadline": "2026-12-24",
+   "deadlineText": "Dec 24, 2026",
+   "who": "Mailed a data incident notice by CBIZ Benefits & Insurance",
+   "states": null,
+   "url": "https://getclassback.com/settlements/cbiz-breach/",
+   "officialUrl": "https://cbizdatabreachsettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/cbiz-breach/card.png",
+    "story": "https://getclassback.com/social/cbiz-breach/story.png",
+    "reel": "https://getclassback.com/social/cbiz-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/cbiz-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "equifax-score",
+   "short": "Equifax",
+   "name": "Equifax credit scores (2022 coding issue)",
+   "category": "Banking & credit",
+   "hook": "Did you get an email or letter about an Equifax credit score settlement?",
+   "headline": "Up to $280",
+   "estText": "Estimated $95–$280",
+   "docs": "Needs the Claim Number and PIN from your notice",
+   "minutes": 3,
+   "deadline": "2026-12-28",
+   "deadlineText": "Dec 28, 2026",
+   "who": "About a 2022 credit score error",
+   "states": null,
+   "url": "https://getclassback.com/settlements/equifax-score/",
+   "officialUrl": "https://www.equifaxfaircreditreportingsettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/equifax-score/card.png",
+    "story": "https://getclassback.com/social/equifax-score/story.png",
+    "reel": "https://getclassback.com/social/equifax-score/reel.mp4",
+    "cover": "https://getclassback.com/social/equifax-score/cover.jpg"
+   }
+  },
+  {
+   "id": "mixbook-pricing",
+   "short": "Mixbook discounts",
+   "name": "Mixbook discount pricing on mixbook.com (CA, OR, WA buyers)",
+   "category": "Product",
+   "hook": "Have you ordered from Mixbook.com while in California, Oregon or Washington since June 2022?",
+   "headline": "$12",
+   "estText": "$12 cash with a claim, or $12 credit automatically",
+   "docs": "Notice ID to file online; none to file by mail",
+   "minutes": 5,
+   "deadline": "2026-12-28",
+   "deadlineText": "Dec 28, 2026",
+   "who": "Bought a discounted item in CA, OR or WA, 2022–2026",
+   "states": [
+    "CA",
+    "OR",
+    "WA"
+   ],
+   "url": "https://getclassback.com/settlements/mixbook-pricing/",
+   "officialUrl": "https://mbpricingsettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/mixbook-pricing/card.png",
+    "story": "https://getclassback.com/social/mixbook-pricing/story.png",
+    "reel": "https://getclassback.com/social/mixbook-pricing/reel.mp4",
+    "cover": "https://getclassback.com/social/mixbook-pricing/cover.jpg"
+   }
+  },
+  {
+   "id": "prime-pixel",
+   "short": "Prime Healthcare",
+   "name": "Prime Healthcare website tracking",
+   "category": "Privacy",
+   "hook": "Were you a Prime Healthcare hospital patient who used its website or patient portal between 2019 and 2023?",
+   "headline": "$20",
+   "estText": "$20",
+   "docs": "Nothing confirmed; keep your notice handy",
+   "minutes": 5,
+   "deadline": "2026-12-28",
+   "deadlineText": "Dec 28, 2026",
+   "who": "Used its website or patient portal, Nov 2019 to Oct 2023",
+   "states": null,
+   "url": "https://getclassback.com/settlements/prime-pixel/",
+   "officialUrl": "https://phsettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/prime-pixel/card.png",
+    "story": "https://getclassback.com/social/prime-pixel/story.png",
+    "reel": "https://getclassback.com/social/prime-pixel/reel.mp4",
+    "cover": "https://getclassback.com/social/prime-pixel/cover.jpg"
+   }
+  },
+  {
+   "id": "sonata-phev-battery",
+   "short": "Sonata Plug-In Hybrid",
+   "name": "Hyundai Sonata Plug-In Hybrid battery repair delays",
+   "category": "Auto",
+   "hook": "Did you own or lease a 2016 to 2019 Hyundai Sonata Plug-In Hybrid?",
+   "headline": null,
+   "estText": "About $10–$15 per day the car waited",
+   "docs": "Needs your VIN and the dates you owned the car",
+   "minutes": 10,
+   "deadline": "2026-12-28",
+   "deadlineText": "Dec 28, 2026",
+   "who": "2016 to 2019, waited 60+ days for a battery repair",
+   "states": null,
+   "url": "https://getclassback.com/settlements/sonata-phev-battery/",
+   "officialUrl": "https://www.hvbatteryrepairsettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/sonata-phev-battery/card.png",
+    "story": "https://getclassback.com/social/sonata-phev-battery/story.png",
+    "reel": "https://getclassback.com/social/sonata-phev-battery/reel.mp4",
+    "cover": "https://getclassback.com/social/sonata-phev-battery/cover.jpg"
+   }
+  },
+  {
+   "id": "goodrx",
+   "short": "GoodRx",
+   "name": "GoodRx health information privacy",
+   "category": "Privacy",
+   "hook": "Have you ever used the GoodRx website or app (including Gold, HeyDoctor or GoodRx Care) before April 20, 2024?",
+   "headline": null,
+   "estText": "Equal share; amount not set",
+   "docs": "Nothing to look up",
+   "minutes": 2,
+   "deadline": "2026-12-29",
+   "deadlineText": "Dec 29, 2026",
+   "who": "Used the GoodRx site, app, Gold, HeyDoctor or Care before April 20, 2024",
+   "states": null,
+   "url": "https://getclassback.com/settlements/goodrx/",
+   "officialUrl": "https://www.goodrxprivacysettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/goodrx/card.png",
+    "story": "https://getclassback.com/social/goodrx/story.png",
+    "reel": "https://getclassback.com/social/goodrx/reel.mp4",
+    "cover": "https://getclassback.com/social/goodrx/cover.jpg"
+   }
+  },
+  {
+   "id": "deere-repair",
+   "short": "John Deere repairs",
+   "name": "John Deere farm equipment dealer repairs",
+   "category": "Product",
+   "hook": "Have you paid a John Deere dealer to service or repair a tractor, combine or other large farm machine?",
+   "headline": null,
+   "estText": "Share of $99M fund; amount not set",
+   "docs": "Notice ID, or repair invoices if you have no notice",
+   "minutes": 10,
+   "deadline": "2026-12-31",
+   "deadlineText": "Dec 31, 2026",
+   "who": "Paid a Deere dealer for farm equipment repair, 2018–2026",
+   "states": null,
+   "url": "https://getclassback.com/settlements/deere-repair/",
+   "officialUrl": "https://www.deererepairsettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/deere-repair/card.png",
+    "story": "https://getclassback.com/social/deere-repair/story.png",
+    "reel": "https://getclassback.com/social/deere-repair/reel.mp4",
+    "cover": "https://getclassback.com/social/deere-repair/cover.jpg"
+   }
+  },
+  {
+   "id": "amca-sonic-breach",
+   "short": "Sonic Healthcare AMCA breach",
+   "name": "AMCA lab billing data breach (Sonic Healthcare, Clinical Pathology Laboratories, Austin Pathology)",
+   "category": "Data breach",
+   "hook": "Did you ever get a letter saying your information may have been in the AMCA medical billing data breach?",
+   "headline": "Up to $5,000",
+   "estText": "About $50, or up to $5,000 with receipts",
+   "docs": "Needs the ID from your notice",
+   "minutes": 10,
+   "deadline": "2027-01-04",
+   "deadlineText": "Jan 4, 2027",
+   "who": "Notice from Clinical Pathology Labs or Austin Pathology",
+   "states": null,
+   "url": "https://getclassback.com/settlements/amca-sonic-breach/",
+   "officialUrl": "https://www.amcadatabreachsettlement-saca.com/",
+   "media": {
+    "card": "https://getclassback.com/social/amca-sonic-breach/card.png",
+    "story": "https://getclassback.com/social/amca-sonic-breach/story.png",
+    "reel": "https://getclassback.com/social/amca-sonic-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/amca-sonic-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "high5-games",
+   "short": "High 5 Casino (WA)",
+   "name": "High 5 Casino social casino coins (Washington)",
+   "category": "Product",
+   "hook": "Have you ever bought coins in the High 5 Casino or High 5 Vegas app while living in Washington?",
+   "headline": null,
+   "estText": "Based on coins bought; not set",
+   "docs": "Your player and app store account IDs",
+   "minutes": 10,
+   "deadline": "2027-01-04",
+   "deadlineText": "Jan 4, 2027",
+   "who": "Bought coins in Washington, 2014–2022",
+   "states": [
+    "WA"
+   ],
+   "url": "https://getclassback.com/settlements/high5-games/",
+   "officialUrl": "https://www.high5lawsuit.com/",
+   "media": {
+    "card": "https://getclassback.com/social/high5-games/card.png",
+    "story": "https://getclassback.com/social/high5-games/story.png",
+    "reel": "https://getclassback.com/social/high5-games/reel.mp4",
+    "cover": "https://getclassback.com/social/high5-games/cover.jpg"
+   }
+  },
+  {
+   "id": "riverside-casino-breach",
+   "short": "Riverside Casino breach",
+   "name": "Riverside Resort & Casino data incident (July 2024)",
+   "category": "Data breach",
+   "hook": "Did you get a notice from Riverside Resort & Casino saying your information was exposed in a 2024 data incident?",
+   "headline": "Up to $3,000",
+   "estText": "About $50 ($75 in CA), or up to $3,000 with proof",
+   "docs": "Needs the ID and PIN from your notice",
+   "minutes": 5,
+   "deadline": "2027-01-04",
+   "deadlineText": "Jan 4, 2027",
+   "who": "Got a notice about the July 2024 data incident",
+   "states": null,
+   "url": "https://getclassback.com/settlements/riverside-casino-breach/",
+   "officialUrl": "https://riversidedatasettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/riverside-casino-breach/card.png",
+    "story": "https://getclassback.com/social/riverside-casino-breach/story.png",
+    "reel": "https://getclassback.com/social/riverside-casino-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/riverside-casino-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "seatgeek-nevada-fees",
+   "short": "SeatGeek Nevada tickets",
+   "name": "SeatGeek ticket fees for Nevada events",
+   "category": "Fees & billing",
+   "hook": "Have you bought tickets on SeatGeek for an event in Nevada, like a Las Vegas show or game?",
+   "headline": null,
+   "estText": "About a share based on fees you paid; amount not set",
+   "docs": "Needs the ID and PIN from your notice",
+   "minutes": 5,
+   "deadline": "2027-01-05",
+   "deadlineText": "Jan 5, 2027",
+   "who": "Bought tickets for a Nevada event, Nov 2020 to May 2025",
+   "states": null,
+   "url": "https://getclassback.com/settlements/seatgeek-nevada-fees/",
+   "officialUrl": "https://www.seatgeeknevadaclassaction.com/",
+   "media": {
+    "card": "https://getclassback.com/social/seatgeek-nevada-fees/card.png",
+    "story": "https://getclassback.com/social/seatgeek-nevada-fees/story.png",
+    "reel": "https://getclassback.com/social/seatgeek-nevada-fees/reel.mp4",
+    "cover": "https://getclassback.com/social/seatgeek-nevada-fees/cover.jpg"
+   }
+  },
+  {
+   "id": "red-coats-breach",
+   "short": "Red Coats data breach",
+   "name": "Red Coats, Inc. May 2025 data incident",
+   "category": "Data breach",
+   "hook": "Did you get a letter from Red Coats, Inc. saying your personal information was involved in a May 2025 cyberattack?",
+   "headline": "Up to $5,000",
+   "estText": "Up to $100 for time, up to $5,000 with proof",
+   "docs": "Needs the ID and PIN from your notice",
+   "minutes": 10,
+   "deadline": "2027-01-07",
+   "deadlineText": "Jan 7, 2027",
+   "who": "Sent a notice letter about the May 2025 incident",
+   "states": null,
+   "url": "https://getclassback.com/settlements/red-coats-breach/",
+   "officialUrl": "https://redcoatssettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/red-coats-breach/card.png",
+    "story": "https://getclassback.com/social/red-coats-breach/story.png",
+    "reel": "https://getclassback.com/social/red-coats-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/red-coats-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "costa-florida",
+   "short": "Costa sunglasses (FL)",
+   "name": "Costa Del Mar sunglasses (Florida)",
+   "category": "Product",
+   "hook": "Did you buy Costa sunglasses between 2013 and 2018 while you were a Florida citizen?",
+   "headline": null,
+   "estText": "Share per pair; not set",
+   "docs": "Receipts only if claiming more than 5 pairs",
+   "minutes": 5,
+   "deadline": "2027-01-11",
+   "deadlineText": "Jan 11, 2027",
+   "who": "Non-prescription pairs, Jul 2013 to Jan 2018",
+   "states": [
+    "FL"
+   ],
+   "url": "https://getclassback.com/settlements/costa-florida/",
+   "officialUrl": "https://costasunglasslitigation.com/",
+   "media": {
+    "card": "https://getclassback.com/social/costa-florida/card.png",
+    "story": "https://getclassback.com/social/costa-florida/story.png",
+    "reel": "https://getclassback.com/social/costa-florida/reel.mp4",
+    "cover": "https://getclassback.com/social/costa-florida/cover.jpg"
+   }
+  },
+  {
+   "id": "expressvpn-renewal",
+   "short": "ExpressVPN auto-renewal",
+   "name": "ExpressVPN subscription auto-renewals (California)",
+   "category": "Fees & billing",
+   "hook": "Have you ever had an ExpressVPN subscription that renewed automatically?",
+   "headline": null,
+   "estText": "Up to 2x your charges; depends on claims",
+   "docs": "Needs the ID from your notice",
+   "minutes": 5,
+   "deadline": "2027-01-12",
+   "deadlineText": "Jan 12, 2027",
+   "who": "Auto-renewed while living in California, 2022–2025",
+   "states": [
+    "CA"
+   ],
+   "url": "https://getclassback.com/settlements/expressvpn-renewal/",
+   "officialUrl": "https://www.marinvpnsettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/expressvpn-renewal/card.png",
+    "story": "https://getclassback.com/social/expressvpn-renewal/story.png",
+    "reel": "https://getclassback.com/social/expressvpn-renewal/reel.mp4",
+    "cover": "https://getclassback.com/social/expressvpn-renewal/cover.jpg"
+   }
+  },
+  {
+   "id": "nysid-breach",
+   "short": "NYSID data breach",
+   "name": "New York School of Interior Design (NYSID) 2023 data breach",
+   "category": "Data breach",
+   "hook": "Did you get a notice that your information was part of the November 2023 New York School of Interior Design cyberattack?",
+   "headline": "Up to $5,000",
+   "estText": "$50 cash, or up to $5,000 with receipts",
+   "docs": "Needs the ID and PIN from your notice",
+   "minutes": 10,
+   "deadline": "2027-01-12",
+   "deadlineText": "Jan 12, 2027",
+   "who": "Info affected in the Nov 2023 cyberattack",
+   "states": null,
+   "url": "https://getclassback.com/settlements/nysid-breach/",
+   "officialUrl": "https://nysiddatasettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/nysid-breach/card.png",
+    "story": "https://getclassback.com/social/nysid-breach/story.png",
+    "reel": "https://getclassback.com/social/nysid-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/nysid-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "lowe-engineers-breach",
+   "short": "Lowe Engineers data breach",
+   "name": "Lowe Engineers data incident (December 2024 cyberattack)",
+   "category": "Data breach",
+   "hook": "Did Lowe Engineers ever notify you that your personal information was involved in a data incident?",
+   "headline": "Up to $5,500",
+   "estText": "$50, or up to $5,500 in documented losses",
+   "docs": "Needs the ID and PIN from your notice",
+   "minutes": 5,
+   "deadline": "2027-01-13",
+   "deadlineText": "Jan 13, 2027",
+   "who": "Got a letter about the December 2024 cyberattack",
+   "states": null,
+   "url": "https://getclassback.com/settlements/lowe-engineers-breach/",
+   "officialUrl": "https://lowedataincident.com/",
+   "media": {
+    "card": "https://getclassback.com/social/lowe-engineers-breach/card.png",
+    "story": "https://getclassback.com/social/lowe-engineers-breach/story.png",
+    "reel": "https://getclassback.com/social/lowe-engineers-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/lowe-engineers-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "renkim-breach",
+   "short": "Renkim data breach",
+   "name": "Renkim Corporation data breach (March 2025 cyberattack)",
+   "category": "Data breach",
+   "hook": "Did you get a notice that your information was part of the 2025 Renkim Corporation data breach?",
+   "headline": "Up to $4,000",
+   "estText": "$40, or up to $4,000 with documented losses",
+   "docs": "Needs the ID and PIN from your notice",
+   "minutes": 5,
+   "deadline": "2027-01-13",
+   "deadlineText": "Jan 13, 2027",
+   "who": "Got a notice about the March 2025 cyberattack",
+   "states": null,
+   "url": "https://getclassback.com/settlements/renkim-breach/",
+   "officialUrl": "https://renkimdatasettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/renkim-breach/card.png",
+    "story": "https://getclassback.com/social/renkim-breach/story.png",
+    "reel": "https://getclassback.com/social/renkim-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/renkim-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "woodloch-breach",
+   "short": "Woodloch Pines breach",
+   "name": "Woodloch Pines resort data breach (May 2024)",
+   "category": "Data breach",
+   "hook": "Did you get a notice that your information was involved in the 2024 Woodloch Pines resort data breach?",
+   "headline": "Up to $3,500",
+   "estText": "$60, or up to $3,500 with documented losses",
+   "docs": "Needs the ID and PIN from your notice",
+   "minutes": 10,
+   "deadline": "2027-01-13",
+   "deadlineText": "Jan 13, 2027",
+   "who": "Info involved in the May 2024 data breach",
+   "states": null,
+   "url": "https://getclassback.com/settlements/woodloch-breach/",
+   "officialUrl": "https://www.woodlochsettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/woodloch-breach/card.png",
+    "story": "https://getclassback.com/social/woodloch-breach/story.png",
+    "reel": "https://getclassback.com/social/woodloch-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/woodloch-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "blue-ridge-water-breach",
+   "short": "Blue Ridge Water breach",
+   "name": "Blue Ridge Rural Water Company data breach (July 2024)",
+   "category": "Data breach",
+   "hook": "Did you get a notice that your information was involved in the 2024 Blue Ridge Rural Water cyberattack?",
+   "headline": "Up to $2,500",
+   "estText": "$50, or up to $2,500 with documented losses",
+   "docs": "Needs the ID from your notice",
+   "minutes": 10,
+   "deadline": "2027-01-14",
+   "deadlineText": "Jan 14, 2027",
+   "who": "Info involved in the July 2024 cyberattack",
+   "states": null,
+   "url": "https://getclassback.com/settlements/blue-ridge-water-breach/",
+   "officialUrl": "https://blueridgedatasettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/blue-ridge-water-breach/card.png",
+    "story": "https://getclassback.com/social/blue-ridge-water-breach/story.png",
+    "reel": "https://getclassback.com/social/blue-ridge-water-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/blue-ridge-water-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "ford-transit-trail",
+   "short": "Ford Transit Trail vans",
+   "name": "Ford Transit Trail vans (2023–2024 tire clearance)",
+   "category": "Auto",
+   "hook": "Did you buy or lease a brand-new 2023 or 2024 Ford Transit Trail van?",
+   "headline": "$6,000",
+   "estText": "$6,000 per van",
+   "docs": "Needs purchase papers, VIN, W-9, notice ID",
+   "minutes": 20,
+   "deadline": "2027-01-15",
+   "deadlineText": "Jan 15, 2027",
+   "who": "Bought or leased new before June 1, 2024",
+   "states": null,
+   "url": "https://getclassback.com/settlements/ford-transit-trail/",
+   "officialUrl": "https://www.fordtransittrailsettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/ford-transit-trail/card.png",
+    "story": "https://getclassback.com/social/ford-transit-trail/story.png",
+    "reel": "https://getclassback.com/social/ford-transit-trail/reel.mp4",
+    "cover": "https://getclassback.com/social/ford-transit-trail/cover.jpg"
+   }
+  },
+  {
+   "id": "case-foods-breach",
+   "short": "Case Foods data breach",
+   "name": "Case Foods October 2024 data breach",
+   "category": "Data breach",
+   "hook": "Did you get a letter from Case Foods saying your information may have been exposed in an October 2024 cyberattack?",
+   "headline": "Up to $2,000",
+   "estText": "$45, or up to $2,000 with documented losses",
+   "docs": "Needs the ID and PIN from your notice",
+   "minutes": 10,
+   "deadline": "2027-01-17",
+   "deadlineText": "Jan 17, 2027",
+   "who": "Got a breach or settlement notice from Case Foods",
+   "states": null,
+   "url": "https://getclassback.com/settlements/case-foods-breach/",
+   "officialUrl": "https://cfisettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/case-foods-breach/card.png",
+    "story": "https://getclassback.com/social/case-foods-breach/story.png",
+    "reel": "https://getclassback.com/social/case-foods-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/case-foods-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "davita-breach",
+   "short": "DaVita",
+   "name": "DaVita ransomware attack (April 2025)",
+   "category": "Data breach",
+   "hook": "Were you told your information may have been involved in DaVita's April 2025 ransomware attack?",
+   "headline": "Up to $2,550",
+   "estText": "About $50, plus up to $2,500 for documented losses",
+   "docs": "Needs the Unique ID and PIN from your notice",
+   "minutes": 5,
+   "deadline": "2027-01-19",
+   "deadlineText": "Jan 19, 2027",
+   "who": "Got a notice that your information was involved",
+   "states": null,
+   "url": "https://getclassback.com/settlements/davita-breach/",
+   "officialUrl": "https://dvacyberattacksettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/davita-breach/card.png",
+    "story": "https://getclassback.com/social/davita-breach/story.png",
+    "reel": "https://getclassback.com/social/davita-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/davita-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "picis-breach",
+   "short": "Picis Medstreaming breach",
+   "name": "Picis Clinical Solutions (Medstreaming) data breach",
+   "category": "Data breach",
+   "hook": "Did you get a letter or postcard saying your information may have been exposed in the Picis Clinical Solutions (Medstreaming) data breach?",
+   "headline": "Up to $2,500",
+   "estText": "$20, or up to $2,500 with documented losses",
+   "docs": "Needs the ID from your notice",
+   "minutes": 5,
+   "deadline": "2027-01-19",
+   "deadlineText": "Jan 19, 2027",
+   "who": "Notified your information was possibly accessed in 2025",
+   "states": null,
+   "url": "https://getclassback.com/settlements/picis-breach/",
+   "officialUrl": "https://www.pcsdatasettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/picis-breach/card.png",
+    "story": "https://getclassback.com/social/picis-breach/story.png",
+    "reel": "https://getclassback.com/social/picis-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/picis-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "amex-robocalls",
+   "short": "Amex wrong-number calls",
+   "name": "American Express prerecorded calls to wrong cell numbers",
+   "category": "Privacy",
+   "hook": "Between 2019 and 2025, did you get a recorded American Express call on your cell phone about someone else's card?",
+   "headline": "$100",
+   "estText": "About $100 per number if half the class claims",
+   "docs": "Needs the ID from your notice",
+   "minutes": 5,
+   "deadline": "2027-01-21",
+   "deadlineText": "Jan 21, 2027",
+   "who": "Recorded call about someone else's card, 2019–2025",
+   "states": null,
+   "url": "https://getclassback.com/settlements/amex-robocalls/",
+   "officialUrl": "https://amextelephonesettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/amex-robocalls/card.png",
+    "story": "https://getclassback.com/social/amex-robocalls/story.png",
+    "reel": "https://getclassback.com/social/amex-robocalls/reel.mp4",
+    "cover": "https://getclassback.com/social/amex-robocalls/cover.jpg"
+   }
+  },
+  {
+   "id": "columbia-breach",
+   "short": "Columbia University",
+   "name": "Columbia University data breach (May 2025)",
+   "category": "Data breach",
+   "hook": "Were you sent a notice about the May 2025 Columbia University cyberattack?",
+   "headline": "Up to $8,500",
+   "estText": "Up to $8,500 with loss proof, or a cash share",
+   "docs": "Needs the ID from your notice",
+   "minutes": 10,
+   "deadline": "2027-01-21",
+   "deadlineText": "Jan 21, 2027",
+   "who": "Got a notice about the May 2025 cyberattack",
+   "states": null,
+   "url": "https://getclassback.com/settlements/columbia-breach/",
+   "officialUrl": "https://columbiauniversitydatasettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/columbia-breach/card.png",
+    "story": "https://getclassback.com/social/columbia-breach/story.png",
+    "reel": "https://getclassback.com/social/columbia-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/columbia-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "warner-music-breach",
+   "short": "Warner Music 2020 breach",
+   "name": "Warner Music Group online stores card data breach (2020)",
+   "category": "Data breach",
+   "hook": "Did you buy something with a card on a Warner Music Group online store between April 25 and August 5, 2020?",
+   "headline": "Up to $100",
+   "estText": "About $50; about $100 for California residents",
+   "docs": "The Claim/Notice ID from your notice",
+   "minutes": 5,
+   "deadline": "2027-01-22",
+   "deadlineText": "Jan 22, 2027",
+   "who": "Card purchase, Apr 25 – Aug 5, 2020",
+   "states": null,
+   "url": "https://getclassback.com/settlements/warner-music-breach/",
+   "officialUrl": "https://www.wmgdatasettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/warner-music-breach/card.png",
+    "story": "https://getclassback.com/social/warner-music-breach/story.png",
+    "reel": "https://getclassback.com/social/warner-music-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/warner-music-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "cornwell-tools-breach",
+   "short": "Cornwell Tools data incident",
+   "name": "Cornwell Quality Tools data incident (December 2024)",
+   "category": "Data breach",
+   "hook": "Did you get a letter from Cornwell Quality Tools about a data incident involving your personal information?",
+   "headline": "Up to $5,000",
+   "estText": "$50, or up to $5,000 with documented losses",
+   "docs": "Needs the ID from your notice",
+   "minutes": 10,
+   "deadline": "2027-01-25",
+   "deadlineText": "Jan 25, 2027",
+   "who": "Told your info may have been exposed in Dec 2024",
+   "states": null,
+   "url": "https://getclassback.com/settlements/cornwell-tools-breach/",
+   "officialUrl": "https://cqtcybersettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/cornwell-tools-breach/card.png",
+    "story": "https://getclassback.com/social/cornwell-tools-breach/story.png",
+    "reel": "https://getclassback.com/social/cornwell-tools-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/cornwell-tools-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "gateway-community-breach",
+   "short": "Gateway Community Services",
+   "name": "Gateway Community Services data breach (April 2025)",
+   "category": "Data breach",
+   "hook": "Did you get a notice from Gateway Community Services about its April 2025 data breach?",
+   "headline": "Up to $5,000",
+   "estText": "About $75, or up to $5,000 with proof of losses",
+   "docs": "Needs the ID from your notice",
+   "minutes": 10,
+   "deadline": "2027-01-25",
+   "deadlineText": "Jan 25, 2027",
+   "who": "Got a 2025 data breach letter from Gateway",
+   "states": null,
+   "url": "https://getclassback.com/settlements/gateway-community-breach/",
+   "officialUrl": "https://gatewaydataincidentsettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/gateway-community-breach/card.png",
+    "story": "https://getclassback.com/social/gateway-community-breach/story.png",
+    "reel": "https://getclassback.com/social/gateway-community-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/gateway-community-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "eyecare-partners-breach",
+   "short": "EyeCare Partners breach",
+   "name": "EyeCare Partners eye doctor data incident (2024–2025)",
+   "category": "Data breach",
+   "hook": "Did you get a letter from EyeCare Partners about a data incident involving your information?",
+   "headline": "Up to $3,000",
+   "estText": "$50 flat, or up to $3,000 with receipts",
+   "docs": "Needs the ID from your notice",
+   "minutes": 5,
+   "deadline": "2027-01-26",
+   "deadlineText": "Jan 26, 2027",
+   "who": "Got a data incident letter from EyeCare Partners",
+   "states": null,
+   "url": "https://getclassback.com/settlements/eyecare-partners-breach/",
+   "officialUrl": "https://www.eyecarepartnerssettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/eyecare-partners-breach/card.png",
+    "story": "https://getclassback.com/social/eyecare-partners-breach/story.png",
+    "reel": "https://getclassback.com/social/eyecare-partners-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/eyecare-partners-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "lakeside-pediatric-breach",
+   "short": "Lakeside Pediatric breach",
+   "name": "Lakeside Pediatric & Adolescent Medicine data breach (Idaho, October 2024)",
+   "category": "Data breach",
+   "hook": "Did you or your child get a notice about the October 2024 Lakeside Pediatric cyberattack?",
+   "headline": "Up to $2,500",
+   "estText": "Equal share, or up to $2,500 in documented losses",
+   "docs": "Needs the ID and PIN from your notice",
+   "minutes": 10,
+   "deadline": "2027-01-28",
+   "deadlineText": "Jan 28, 2027",
+   "who": "Got a notice about the Oct. 2024 data incident",
+   "states": null,
+   "url": "https://getclassback.com/settlements/lakeside-pediatric-breach/",
+   "officialUrl": "https://www.lakesidesettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/lakeside-pediatric-breach/card.png",
+    "story": "https://getclassback.com/social/lakeside-pediatric-breach/story.png",
+    "reel": "https://getclassback.com/social/lakeside-pediatric-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/lakeside-pediatric-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "dothouse-breach",
+   "short": "DotHouse Health breach",
+   "name": "DotHouse Health patient data incident (2022)",
+   "category": "Data breach",
+   "hook": "Did you get a letter from DotHouse Health about a data incident?",
+   "headline": "Up to $2,000",
+   "estText": "About $40, or up to $2,000 with proof of losses",
+   "docs": "Needs the ID from your notice",
+   "minutes": 5,
+   "deadline": "2027-01-29",
+   "deadlineText": "Jan 29, 2027",
+   "who": "Got a 2025 letter about a 2022 data incident",
+   "states": null,
+   "url": "https://getclassback.com/settlements/dothouse-breach/",
+   "officialUrl": "https://www.dothousedatasettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/dothouse-breach/card.png",
+    "story": "https://getclassback.com/social/dothouse-breach/story.png",
+    "reel": "https://getclassback.com/social/dothouse-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/dothouse-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "realpage-renters",
+   "short": "Apartment renters (RealPage)",
+   "name": "Apartment rents and RealPage pricing software",
+   "category": "Housing",
+   "hook": "Did you rent an apartment between October 2018 and November 2025?",
+   "headline": null,
+   "estText": "Based on rent paid; not set",
+   "docs": "Needs a lease or rent record for each apartment",
+   "minutes": 15,
+   "deadline": "2027-01-29",
+   "deadlineText": "Jan 29, 2027",
+   "who": "Paid rent to a landlord for a unit in an apartment building",
+   "states": null,
+   "url": "https://getclassback.com/settlements/realpage-renters/",
+   "officialUrl": "https://www.realpagerentalsettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/realpage-renters/card.png",
+    "story": "https://getclassback.com/social/realpage-renters/story.png",
+    "reel": "https://getclassback.com/social/realpage-renters/reel.mp4",
+    "cover": "https://getclassback.com/social/realpage-renters/cover.jpg"
+   }
+  },
+  {
+   "id": "bigfork-valley-breach",
+   "short": "Bigfork Valley Hospital",
+   "name": "Bigfork Valley Hospital data breach (November 2024)",
+   "category": "Data breach",
+   "hook": "Did you get a notice that your information was part of the Bigfork Valley Hospital data breach?",
+   "headline": "Up to $2,000",
+   "estText": "Up to $80 for time; up to $2,000 with proof",
+   "docs": "Needs the ID and PIN from your notice",
+   "minutes": 10,
+   "deadline": "2027-02-01",
+   "deadlineText": "Feb 1, 2027",
+   "who": "Got a notice about the November 2024 cyberattack",
+   "states": null,
+   "url": "https://getclassback.com/settlements/bigfork-valley-breach/",
+   "officialUrl": "https://bigforkvalleydatasettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/bigfork-valley-breach/card.png",
+    "story": "https://getclassback.com/social/bigfork-valley-breach/story.png",
+    "reel": "https://getclassback.com/social/bigfork-valley-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/bigfork-valley-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "johnson-controls-breach",
+   "short": "Johnson Controls data breach",
+   "name": "Johnson Controls 2023 data incident",
+   "category": "Data breach",
+   "hook": "Did you get a notice from Johnson Controls about a data incident involving your personal information?",
+   "headline": "Up to $5,000",
+   "estText": "About $50, or up to $5,000 with receipts",
+   "docs": "Needs the ID from your notice",
+   "minutes": 5,
+   "deadline": "2027-02-01",
+   "deadlineText": "Feb 1, 2027",
+   "who": "Got a notice about its 2023 data incident",
+   "states": null,
+   "url": "https://getclassback.com/settlements/johnson-controls-breach/",
+   "officialUrl": "https://www.johnsoncontrolsdatasettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/johnson-controls-breach/card.png",
+    "story": "https://getclassback.com/social/johnson-controls-breach/story.png",
+    "reel": "https://getclassback.com/social/johnson-controls-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/johnson-controls-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "quatrro-breach",
+   "short": "Quatrro data breach",
+   "name": "Quatrro Business Support Services data breach (November 2025)",
+   "category": "Data breach",
+   "hook": "Did you get a letter or postcard about the Quatrro Business Support Services data breach?",
+   "headline": "Up to $3,000",
+   "estText": "Equal cash share, or up to $3,000 with proof of losses",
+   "docs": "Needs the ID and PIN from your notice",
+   "minutes": 10,
+   "deadline": "2027-02-03",
+   "deadlineText": "Feb 3, 2027",
+   "who": "Got a notice about the November 2025 cyberattack",
+   "states": null,
+   "url": "https://getclassback.com/settlements/quatrro-breach/",
+   "officialUrl": "https://www.quatrrodatasettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/quatrro-breach/card.png",
+    "story": "https://getclassback.com/social/quatrro-breach/story.png",
+    "reel": "https://getclassback.com/social/quatrro-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/quatrro-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "winix-hepa",
+   "short": "Winix air purifiers",
+   "name": "Winix True HEPA air purifiers and filters",
+   "category": "Product",
+   "hook": "Did you buy a Winix air purifier or replacement filter between September 2020 and October 2026?",
+   "headline": "Up to $12",
+   "estText": "About $12 max per person; less if many claim",
+   "docs": "Needs the ID from your notice",
+   "minutes": 5,
+   "deadline": "2027-02-04",
+   "deadlineText": "Feb 4, 2027",
+   "who": "Bought a purifier or filter, Sept 2020 to Oct 2026",
+   "states": null,
+   "url": "https://getclassback.com/settlements/winix-hepa/",
+   "officialUrl": "https://hepaairfiltersettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/winix-hepa/card.png",
+    "story": "https://getclassback.com/social/winix-hepa/story.png",
+    "reel": "https://getclassback.com/social/winix-hepa/reel.mp4",
+    "cover": "https://getclassback.com/social/winix-hepa/cover.jpg"
+   }
+  },
+  {
+   "id": "progressive-co-total-loss",
+   "short": "Progressive (Colorado)",
+   "name": "Progressive total-loss payouts (Colorado)",
+   "category": "Insurance",
+   "hook": "Did Progressive total your car on your own policy while you lived in Colorado, 2019 to 2026?",
+   "headline": null,
+   "estText": "A share of your car's value; not set",
+   "docs": "Needs the ID and PIN from your notice",
+   "minutes": 3,
+   "deadline": "2027-02-05",
+   "deadlineText": "Feb 5, 2027",
+   "who": "On my own auto policy, 2019 to Jul 2026",
+   "states": [
+    "CO"
+   ],
+   "url": "https://getclassback.com/settlements/progressive-co-total-loss/",
+   "officialUrl": "https://www.cototallossclaim.com/",
+   "media": {
+    "card": "https://getclassback.com/social/progressive-co-total-loss/card.png",
+    "story": "https://getclassback.com/social/progressive-co-total-loss/story.png",
+    "reel": "https://getclassback.com/social/progressive-co-total-loss/reel.mp4",
+    "cover": "https://getclassback.com/social/progressive-co-total-loss/cover.jpg"
+   }
+  },
+  {
+   "id": "bigelow-tea",
+   "short": "Bigelow Tea (CA)",
+   "name": "Bigelow Tea \"Manufactured in the USA\" label (California)",
+   "category": "Food & drink",
+   "hook": "Did you buy Bigelow tea bags at a store in California between 2017 and 2023?",
+   "headline": "Up to $20",
+   "estText": "Up to $10, or $20 with receipts; more if few claim",
+   "docs": "No receipt needed for up to $10",
+   "minutes": 3,
+   "deadline": "2027-02-08",
+   "deadlineText": "Feb 8, 2027",
+   "who": "Bought certain flavors in a California store, 2017–2023",
+   "states": [
+    "CA"
+   ],
+   "url": "https://getclassback.com/settlements/bigelow-tea/",
+   "officialUrl": "https://www.teaclassaction.com/",
+   "media": {
+    "card": "https://getclassback.com/social/bigelow-tea/card.png",
+    "story": "https://getclassback.com/social/bigelow-tea/story.png",
+    "reel": "https://getclassback.com/social/bigelow-tea/reel.mp4",
+    "cover": "https://getclassback.com/social/bigelow-tea/cover.jpg"
+   }
+  },
+  {
+   "id": "millcreek-pediatrics-breach",
+   "short": "Millcreek Pediatrics breach",
+   "name": "Millcreek Pediatrics patient data breach (February 2025)",
+   "category": "Data breach",
+   "hook": "Did you or your child get a letter from Millcreek Pediatrics about a 2025 data breach?",
+   "headline": "Up to $5,000",
+   "estText": "About $50, or up to $5,000 with proof of losses",
+   "docs": "Needs the ID from your notice",
+   "minutes": 10,
+   "deadline": "2027-02-08",
+   "deadlineText": "Feb 8, 2027",
+   "who": "Got a notice about the February 2025 data breach",
+   "states": null,
+   "url": "https://getclassback.com/settlements/millcreek-pediatrics-breach/",
+   "officialUrl": "https://millcreekdatasettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/millcreek-pediatrics-breach/card.png",
+    "story": "https://getclassback.com/social/millcreek-pediatrics-breach/story.png",
+    "reel": "https://getclassback.com/social/millcreek-pediatrics-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/millcreek-pediatrics-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "atm-surcharge",
+   "short": "Nonbank ATM fees",
+   "name": "ATM surcharges at nonbank ATMs (Visa and Mastercard)",
+   "category": "Fees & billing",
+   "hook": "Between Oct 2007 and Aug 2026, did you pay a fee to take cash out of an ATM at a store, gas station, bar or hotel in the U.S.?",
+   "headline": null,
+   "estText": "Based on fees claimed; not set",
+   "docs": "Estimate how many ATM fees you paid",
+   "minutes": 5,
+   "deadline": "2027-02-10",
+   "deadlineText": "Feb 10, 2027",
+   "who": "At an ATM not owned by a bank, Oct 2007 to Aug 2026",
+   "states": null,
+   "url": "https://getclassback.com/settlements/atm-surcharge/",
+   "officialUrl": "https://www.nonbankatmsurchargesettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/atm-surcharge/card.png",
+    "story": "https://getclassback.com/social/atm-surcharge/story.png",
+    "reel": "https://getclassback.com/social/atm-surcharge/reel.mp4",
+    "cover": "https://getclassback.com/social/atm-surcharge/cover.jpg"
+   }
+  },
+  {
+   "id": "coffee-bean-breach",
+   "short": "Coffee Bean & Tea Leaf data",
+   "name": "The Coffee Bean & Tea Leaf 2024 data security incident",
+   "category": "Data breach",
+   "hook": "Did you get a notice saying The Coffee Bean & Tea Leaf's 2024 data security incident may have involved your personal information?",
+   "headline": "Up to $5,000",
+   "estText": "About $25, +$75 in CA, or up to $5,000 with receipts",
+   "docs": "ID and PIN from your notice to file online",
+   "minutes": 10,
+   "deadline": "2027-02-10",
+   "deadlineText": "Feb 10, 2027",
+   "who": "Notified of the 2024 data security incident",
+   "states": null,
+   "url": "https://getclassback.com/settlements/coffee-bean-breach/",
+   "officialUrl": "https://internationalcoffeesettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/coffee-bean-breach/card.png",
+    "story": "https://getclassback.com/social/coffee-bean-breach/story.png",
+    "reel": "https://getclassback.com/social/coffee-bean-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/coffee-bean-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "heritage-holdings-breach",
+   "short": "Heritage Holdings breach",
+   "name": "Heritage Holdings L.P. data breach (September 2025)",
+   "category": "Data breach",
+   "hook": "Were you told your personal information was part of the Heritage Holdings L.P. data breach in 2025?",
+   "headline": "Up to $5,000",
+   "estText": "About $45, or up to $5,000 with documented losses",
+   "docs": "Needs the ID and PIN from your notice",
+   "minutes": 10,
+   "deadline": "2027-02-16",
+   "deadlineText": "Feb 16, 2027",
+   "who": "Info in files from the Sept 2025 cyberattack",
+   "states": null,
+   "url": "https://getclassback.com/settlements/heritage-holdings-breach/",
+   "officialUrl": "https://hhdatasettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/heritage-holdings-breach/card.png",
+    "story": "https://getclassback.com/social/heritage-holdings-breach/story.png",
+    "reel": "https://getclassback.com/social/heritage-holdings-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/heritage-holdings-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "vanilla-gift-card",
+   "short": "Vanilla gift cards (CA)",
+   "name": "Vanilla gift card balance losses (California)",
+   "category": "Banking & credit",
+   "hook": "Did money vanish from a Vanilla gift card you bought or got in California, 2019 to 2024?",
+   "headline": null,
+   "estText": "Up to $15 per card ($30 max) without proof; your full loss with proof",
+   "docs": "No proof for up to $30",
+   "minutes": 5,
+   "deadline": "2027-02-19",
+   "deadlineText": "Feb 19, 2027",
+   "who": "California residents; card bought in California, Nov 2019 to Sep 2024",
+   "states": [
+    "CA"
+   ],
+   "url": "https://getclassback.com/settlements/vanilla-gift-card/",
+   "officialUrl": "https://www.cagiftcardsettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/vanilla-gift-card/card.png",
+    "story": "https://getclassback.com/social/vanilla-gift-card/story.png",
+    "reel": "https://getclassback.com/social/vanilla-gift-card/reel.mp4",
+    "cover": "https://getclassback.com/social/vanilla-gift-card/cover.jpg"
+   }
+  },
+  {
+   "id": "generic-drugs-ag",
+   "short": "Generic drugs (state AGs)",
+   "name": "Generic prescription drug prices (state attorneys general consumer program)",
+   "category": "Health care",
+   "hook": "Did you buy generic prescription drugs in the U.S. between May 2009 and December 2019?",
+   "headline": null,
+   "estText": "Equal or spending-based share; amount not set",
+   "docs": "No receipts; Option 2 needs a spending estimate",
+   "minutes": 5,
+   "deadline": "2027-03-08",
+   "deadlineText": "Mar 8, 2027",
+   "who": "Bought generic prescriptions May 2009–Dec 2019",
+   "states": null,
+   "url": "https://getclassback.com/settlements/generic-drugs-ag/",
+   "officialUrl": "https://www.aggenericdrugs.com/",
+   "media": {
+    "card": "https://getclassback.com/social/generic-drugs-ag/card.png",
+    "story": "https://getclassback.com/social/generic-drugs-ag/story.png",
+    "reel": "https://getclassback.com/social/generic-drugs-ag/reel.mp4",
+    "cover": "https://getclassback.com/social/generic-drugs-ag/cover.jpg"
+   }
+  },
+  {
+   "id": "colibri-vppa",
+   "short": "Colibri Group courses",
+   "name": "Colibri Group online course websites video privacy (McKissock, Elite Learning, Colibri Real Estate)",
+   "category": "Privacy",
+   "hook": "Have you bought or subscribed to online courses from McKissock, Elite Learning, Colibri Real Estate, Home CEU Connection or FHEA?",
+   "headline": "Up to $102",
+   "estText": "About $51 to $102 each (estimate)",
+   "docs": "Needs the ID and PIN from your notice",
+   "minutes": 5,
+   "deadline": "2027-03-12",
+   "deadlineText": "Mar 12, 2027",
+   "who": "Bought or subscribed to video courses, Oct 2022 to Jun 2026",
+   "states": null,
+   "url": "https://getclassback.com/settlements/colibri-vppa/",
+   "officialUrl": "https://www.cgvppaclassactionsettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/colibri-vppa/card.png",
+    "story": "https://getclassback.com/social/colibri-vppa/story.png",
+    "reel": "https://getclassback.com/social/colibri-vppa/reel.mp4",
+    "cover": "https://getclassback.com/social/colibri-vppa/cover.jpg"
+   }
+  },
+  {
+   "id": "tenet-pixel",
+   "short": "Tenet Healthcare",
+   "name": "Tenet Healthcare website tracking",
+   "category": "Privacy",
+   "hook": "Did you use the website, patient portal or Healthelife app of a Tenet hospital or urgent care (including one Tenet has since sold) between 2017 and 2023?",
+   "headline": "$16",
+   "estText": "$16",
+   "docs": "Needs the ID and PIN from your notice",
+   "minutes": 5,
+   "deadline": "2027-03-15",
+   "deadlineText": "Mar 15, 2027",
+   "who": "Used its website, portal or Healthelife app, 2017 to 2023",
+   "states": null,
+   "url": "https://getclassback.com/settlements/tenet-pixel/",
+   "officialUrl": "https://tenetpixelsettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/tenet-pixel/card.png",
+    "story": "https://getclassback.com/social/tenet-pixel/story.png",
+    "reel": "https://getclassback.com/social/tenet-pixel/reel.mp4",
+    "cover": "https://getclassback.com/social/tenet-pixel/cover.jpg"
+   }
+  },
+  {
+   "id": "crestwyn-breach",
+   "short": "Crestwyn data breach",
+   "name": "Crestwyn Behavioral Health data breach (January 2024)",
+   "category": "Data breach",
+   "hook": "Were you told your information was part of the Crestwyn Behavioral Health data breach?",
+   "headline": "Up to $4,000",
+   "estText": "$40, or up to $4,000 with documented losses",
+   "docs": "Needs the ID and PIN from your notice",
+   "minutes": 5,
+   "deadline": "2027-03-16",
+   "deadlineText": "Mar 16, 2027",
+   "who": "Info involved in the January 2024 email breach",
+   "states": null,
+   "url": "https://getclassback.com/settlements/crestwyn-breach/",
+   "officialUrl": "https://crestwyndatasettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/crestwyn-breach/card.png",
+    "story": "https://getclassback.com/social/crestwyn-breach/story.png",
+    "reel": "https://getclassback.com/social/crestwyn-breach/reel.mp4",
+    "cover": "https://getclassback.com/social/crestwyn-breach/cover.jpg"
+   }
+  },
+  {
+   "id": "hyundai-kia-acu",
+   "short": "Hyundai / Kia airbags",
+   "name": "Hyundai and Kia airbag control units",
+   "category": "Auto",
+   "hook": "Have you owned or leased a Hyundai or Kia from model years 2010 to 2023?",
+   "headline": "Up to $350",
+   "estText": "Up to $350 (recalled) or $150",
+   "docs": "Needs your VIN; a notice ID helps",
+   "minutes": 10,
+   "deadline": "2027-04-08",
+   "deadlineText": "Apr 8, 2027",
+   "who": "Sonata, Kona, Veloster, Optima, Forte or Sedona",
+   "states": null,
+   "url": "https://getclassback.com/settlements/hyundai-kia-acu/",
+   "officialUrl": "https://www.acusettlement.com/hyundaikia",
+   "media": {
+    "card": "https://getclassback.com/social/hyundai-kia-acu/card.png",
+    "story": "https://getclassback.com/social/hyundai-kia-acu/story.png",
+    "reel": "https://getclassback.com/social/hyundai-kia-acu/reel.mp4",
+    "cover": "https://getclassback.com/social/hyundai-kia-acu/cover.jpg"
+   }
+  },
+  {
+   "id": "power-grout",
+   "short": "TEC Power Grout",
+   "name": "TEC Power Grout tile grout (H.B. Fuller)",
+   "category": "Product",
+   "hook": "Have you had TEC Power Grout installed in your home, or bought bags of it?",
+   "headline": "Up to $75,000",
+   "estText": "About 39% of repairs up to $75,000, or up to $250 for bags",
+   "docs": "Needs home ownership proof plus receipts or invoices",
+   "minutes": 20,
+   "deadline": "2027-04-29",
+   "deadlineText": "Apr 29, 2027",
+   "who": "Tile grout installed in a home you own, or bags you bought",
+   "states": null,
+   "url": "https://getclassback.com/settlements/power-grout/",
+   "officialUrl": "https://www.powergroutsettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/power-grout/card.png",
+    "story": "https://getclassback.com/social/power-grout/story.png",
+    "reel": "https://getclassback.com/social/power-grout/reel.mp4",
+    "cover": "https://getclassback.com/social/power-grout/cover.jpg"
+   }
+  },
+  {
+   "id": "natera-billing",
+   "short": "Natera genetic tests",
+   "name": "Natera Panorama and Horizon genetic test billing",
+   "category": "Health care",
+   "hook": "Have you had a Natera Panorama prenatal test or Horizon carrier screening?",
+   "headline": null,
+   "estText": "Share of fund; up to $50 if no payment on record",
+   "docs": "Needs the ID from your notice",
+   "minutes": 10,
+   "deadline": "2027-05-03",
+   "deadlineText": "May 3, 2027",
+   "who": "Panorama or Horizon test billed over the threshold",
+   "states": null,
+   "url": "https://getclassback.com/settlements/natera-billing/",
+   "officialUrl": "https://www.geneticscreeningtestsettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/natera-billing/card.png",
+    "story": "https://getclassback.com/social/natera-billing/story.png",
+    "reel": "https://getclassback.com/social/natera-billing/reel.mp4",
+    "cover": "https://getclassback.com/social/natera-billing/cover.jpg"
+   }
+  },
+  {
+   "id": "toyota-acu",
+   "short": "Toyota airbag control units",
+   "name": "Toyota airbag control units (Corolla, Avalon, Tacoma, Tundra, Sequoia)",
+   "category": "Auto",
+   "hook": "Have you owned or leased a Toyota Corolla, Avalon, Tacoma, Tundra or Sequoia?",
+   "headline": "Up to $250",
+   "estText": "Up to $250 each, plus expense refunds",
+   "docs": "Your VIN; a paper form by mail",
+   "minutes": 15,
+   "deadline": "2028-12-11",
+   "deadlineText": "Dec 11, 2028",
+   "who": "Owned or leased by July 31, 2023, even if sold since",
+   "states": null,
+   "url": "https://getclassback.com/settlements/toyota-acu/",
+   "officialUrl": "https://www.airbagcontrolunitsettlement.com/",
+   "media": {
+    "card": "https://getclassback.com/social/toyota-acu/card.png",
+    "story": "https://getclassback.com/social/toyota-acu/story.png",
+    "reel": "https://getclassback.com/social/toyota-acu/reel.mp4",
+    "cover": "https://getclassback.com/social/toyota-acu/cover.jpg"
+   }
+  }
+ ],
+ "tips": [
+  {
+   "slug": "how-classback-works",
+   "eyebrow": "Classback",
+   "title": "Find settlements you may qualify for in a few minutes",
+   "points": [
+    "Answer a few quick questions. No account needed.",
+    "See settlements that may fit you, with payouts and deadlines.",
+    "Every listing shows where its facts came from and when they were last checked.",
+    "Free, with no trackers, and we never sell your data."
+   ],
+   "media": {
+    "card": "https://getclassback.com/social/tip-how-classback-works/card.png",
+    "story": "https://getclassback.com/social/tip-how-classback-works/story.png",
+    "reel": "https://getclassback.com/social/tip-how-classback-works/reel.mp4",
+    "cover": "https://getclassback.com/social/tip-how-classback-works/cover.jpg"
+   }
+  },
+  {
+   "slug": "no-receipt",
+   "eyebrow": "Good to know",
+   "title": "Lost the receipt? You may still be able to claim",
+   "points": [
+    "Many settlements pay a set amount with no proof of purchase.",
+    "Receipts or records can raise the payment in some settlements.",
+    "Each settlement sets its own rules, so check them before you file."
+   ],
+   "media": {
+    "card": "https://getclassback.com/social/tip-no-receipt/card.png",
+    "story": "https://getclassback.com/social/tip-no-receipt/story.png",
+    "reel": "https://getclassback.com/social/tip-no-receipt/reel.mp4",
+    "cover": "https://getclassback.com/social/tip-no-receipt/cover.jpg"
+   }
+  },
+  {
+   "slug": "spot-a-fake",
+   "eyebrow": "Stay safe",
+   "title": "Got a settlement letter? How to tell if it's real",
+   "points": [
+    "Real settlements never charge a fee to file a claim.",
+    "They won't ask for your bank password or full card number.",
+    "Check that the website matches the official settlement website.",
+    "Classback's letter checker can point out warning signs."
+   ],
+   "media": {
+    "card": "https://getclassback.com/social/tip-spot-a-fake/card.png",
+    "story": "https://getclassback.com/social/tip-spot-a-fake/story.png",
+    "reel": "https://getclassback.com/social/tip-spot-a-fake/reel.mp4",
+    "cover": "https://getclassback.com/social/tip-spot-a-fake/cover.jpg"
+   }
+  },
+  {
+   "slug": "what-is-a-settlement",
+   "eyebrow": "The basics",
+   "title": "What is a class action settlement?",
+   "points": [
+    "A company settles a lawsuit brought for a large group of people.",
+    "It pays into a fund, usually without admitting it did anything wrong.",
+    "People in the group can file a claim for a share before the deadline."
+   ],
+   "media": {
+    "card": "https://getclassback.com/social/tip-what-is-a-settlement/card.png",
+    "story": "https://getclassback.com/social/tip-what-is-a-settlement/story.png",
+    "reel": "https://getclassback.com/social/tip-what-is-a-settlement/reel.mp4",
+    "cover": "https://getclassback.com/social/tip-what-is-a-settlement/cover.jpg"
+   }
+  },
+  {
+   "slug": "when-do-you-get-paid",
+   "eyebrow": "Good to know",
+   "title": "Filed a claim? When the money usually arrives",
+   "points": [
+    "Payments usually start after the court gives final approval.",
+    "That often takes months, and longer if someone appeals.",
+    "Keep the confirmation the settlement website gives you."
+   ],
+   "media": {
+    "card": "https://getclassback.com/social/tip-when-do-you-get-paid/card.png",
+    "story": "https://getclassback.com/social/tip-when-do-you-get-paid/story.png",
+    "reel": "https://getclassback.com/social/tip-when-do-you-get-paid/reel.mp4",
+    "cover": "https://getclassback.com/social/tip-when-do-you-get-paid/cover.jpg"
+   }
+  },
+  {
+   "slug": "no-lawyer-needed",
+   "eyebrow": "The basics",
+   "title": "You don't need a lawyer to file a claim",
+   "points": [
+    "Filing a settlement claim is free.",
+    "The lawyers who brought the case are paid from the settlement, as the court allows.",
+    "Many claims take just a few minutes online."
+   ],
+   "media": {
+    "card": "https://getclassback.com/social/tip-no-lawyer-needed/card.png",
+    "story": "https://getclassback.com/social/tip-no-lawyer-needed/story.png",
+    "reel": "https://getclassback.com/social/tip-no-lawyer-needed/reel.mp4",
+    "cover": "https://getclassback.com/social/tip-no-lawyer-needed/cover.jpg"
+   }
+  },
+  {
+   "slug": "data-breach-notice",
+   "eyebrow": "Data breaches",
+   "title": "Got a data breach notice? Keep it",
+   "points": [
+    "Many data breach settlements pay cash or offer credit monitoring.",
+    "The ID printed on your notice can make filing faster.",
+    "Some pay more if you can show losses or time spent."
+   ],
+   "media": {
+    "card": "https://getclassback.com/social/tip-data-breach-notice/card.png",
+    "story": "https://getclassback.com/social/tip-data-breach-notice/story.png",
+    "reel": "https://getclassback.com/social/tip-data-breach-notice/reel.mp4",
+    "cover": "https://getclassback.com/social/tip-data-breach-notice/cover.jpg"
+   }
+  },
+  {
+   "slug": "deadlines-are-strict",
+   "eyebrow": "Good to know",
+   "title": "Settlement deadlines are strict",
+   "points": [
+    "Claims filed after the deadline usually aren't paid.",
+    "Each settlement lists its deadline on its official website.",
+    "Classback shows how many days are left for every settlement."
+   ],
+   "media": {
+    "card": "https://getclassback.com/social/tip-deadlines-are-strict/card.png",
+    "story": "https://getclassback.com/social/tip-deadlines-are-strict/story.png",
+    "reel": "https://getclassback.com/social/tip-deadlines-are-strict/reel.mp4",
+    "cover": "https://getclassback.com/social/tip-deadlines-are-strict/cover.jpg"
+   }
+  },
+  {
+   "slug": "why-payouts-change",
+   "eyebrow": "Good to know",
+   "title": "Why settlement payouts are often a range",
+   "points": [
+    "Many settlements split a fixed fund among everyone who files.",
+    "If fewer people claim, each payment can be bigger.",
+    "That's why early estimates are often given as a range."
+   ],
+   "media": {
+    "card": "https://getclassback.com/social/tip-why-payouts-change/card.png",
+    "story": "https://getclassback.com/social/tip-why-payouts-change/story.png",
+    "reel": "https://getclassback.com/social/tip-why-payouts-change/reel.mp4",
+    "cover": "https://getclassback.com/social/tip-why-payouts-change/cover.jpg"
+   }
+  }
+ ],
+ "howtos": [
+  {
+   "slug": "two-minute-check",
+   "title": "How to find settlements you may qualify for",
+   "caption": "How to check which class action settlements you may qualify for, in about 2 minutes. Tap what sounds familiar, answer a few quick questions, and see your possible matches with payouts, deadlines and what you need to file. Free, no account.",
+   "youtubeTitle": "How to find class action settlements you may qualify for (2-minute check)",
+   "seconds": 50,
+   "media": {
+    "reel": "https://getclassback.com/social/howto-two-minute-check/reel.mp4",
+    "cover": "https://getclassback.com/social/howto-two-minute-check/cover.jpg"
+   }
+  },
+  {
+   "slug": "letter-checker",
+   "title": "Got a settlement email or letter? How to check if it's real",
+   "caption": "Got an email or letter saying you're owed money from a settlement? Paste it into Classback's letter checker to see whether it looks real, which settlement it's about, and where its links really go. Real settlements never charge a fee to file a claim.",
+   "youtubeTitle": "Is this settlement email real? How to check in seconds",
+   "seconds": 25,
+   "media": {
+    "reel": "https://getclassback.com/social/howto-letter-checker/reel.mp4",
+    "cover": "https://getclassback.com/social/howto-letter-checker/cover.jpg"
+   }
+  }
+ ]
+}

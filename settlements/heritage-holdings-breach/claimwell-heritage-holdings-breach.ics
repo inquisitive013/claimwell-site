@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:heritage-holdings-breach-deadline@claimwell
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Claim deadline: Heritage Holdings L.P. data breach (September 2025)
+  settlement
+TRANSP:TRANSPARENT
+DESCRIPTION:File on the official site: https://hhdatasettlement.com/\n\nCon
+ firm the date on the official settlement site\; it can change. Added from 
+ Classback\, an independent guide.
+URL:https://hhdatasettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Heritage Holdings L.P. data breach (September 2
+ 025) settlement
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Heritage Holdings L.P. data breach (September 2
+ 025) settlement
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

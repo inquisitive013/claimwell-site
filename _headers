@@ -1,0 +1,12 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+/*.ics
+  Content-Type: text/calendar; charset=utf-8
+/data/*
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: max-age=300
+/check/ocr/*
+  Cache-Control: public, max-age=31536000, immutable

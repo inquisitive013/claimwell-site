@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lakeside-pediatric-breach-deadline@claimwell
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Claim deadline: Lakeside Pediatric & Adolescent Medicine data breac
+ h (Idaho\, October 2024) settlement
+TRANSP:TRANSPARENT
+DESCRIPTION:File on the official site: https://www.lakesidesettlement.com/\
+ n\nConfirm the date on the official settlement site\; it can change. Added
+  from Classback\, an independent guide.
+URL:https://www.lakesidesettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Lakeside Pediatric & Adolescent Medicine data b
+ reach (Idaho\, October 2024) settlement
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Lakeside Pediatric & Adolescent Medicine data b
+ reach (Idaho\, October 2024) settlement
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

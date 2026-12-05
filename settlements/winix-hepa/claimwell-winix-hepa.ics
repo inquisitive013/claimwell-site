@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:winix-hepa-deadline@claimwell
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Claim deadline: Winix True HEPA air purifiers and filters settlemen
+ t
+TRANSP:TRANSPARENT
+DESCRIPTION:File on the official site: https://hepaairfiltersettlement.com/
+ \n\nConfirm the date on the official settlement site\; it can change. Adde
+ d from Classback\, an independent guide.
+URL:https://hepaairfiltersettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Winix True HEPA air purifiers and filters settl
+ ement
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Claim deadline: Winix True HEPA air purifiers and filters settl
+ ement
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
