@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expressvpn-renewal-deadline@claimwell
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Settlement claim deadline (Classback)
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: ExpressVPN subscription auto-renewals (Californ
+ ia) settlement.\n\nFile on the official site: https://www.marinvpnsettleme
+ nt.com/\n\nConfirm the date on the official settlement site\; it can chang
+ e. Added from Classback\, an independent guide.
+URL:https://www.marinvpnsettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement claim deadline (Classback)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement claim deadline (Classback)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

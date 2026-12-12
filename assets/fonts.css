@@ -1,0 +1,4 @@
+/* The typeface of the 2-minute check (the rest of the site declares the same face in site.css): Instrument Sans,
+   variable from 400 to 700, cut down to Latin characters and served from this site (no font service). It's under the
+   SIL Open Font License; see fonts/OFL-instrument-sans.txt. */
+@font-face { font-family: "Instrument Sans"; font-weight: 400 700; font-style: normal; font-display: swap; src: url(fonts/InstrumentSans-Variable.woff2) format("woff2"); }

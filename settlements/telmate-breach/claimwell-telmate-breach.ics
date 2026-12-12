@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:telmate-breach-deadline@claimwell
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Settlement claim deadline (Classback)
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Telmate / ViaPath prison communications service
+ s data incident (August 2020) settlement.\n\nFile on the official site: ht
+ tps://www.telmatedatabreachsettlement.com/\n\nConfirm the date on the offi
+ cial settlement site\; it can change. Added from Classback\, an independen
+ t guide.
+URL:https://www.telmatedatabreachsettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement claim deadline (Classback)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement claim deadline (Classback)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

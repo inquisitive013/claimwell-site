@@ -1,0 +1,9 @@
+The letter checker on Classback's 2-minute check can read the text in a photo of a letter, in your browser.
+The photo isn't uploaded or stored. It's read with these open-source components, served from this folder:
+
+Tesseract.js 7.0.0 (tesseract.min.js, worker.min.js), https://github.com/naptha/tesseract.js
+  Apache License 2.0: LICENSE-tesseract.js.txt. Bundled libraries: tesseract.min.js.LICENSE.txt, worker.min.js.LICENSE.txt.
+tesseract.js-core 7.0.0 (core/), the Tesseract OCR engine compiled to WebAssembly, https://github.com/naptha/tesseract.js-core
+  Apache License 2.0: LICENSE-tesseract.js-core.txt.
+English trained data for Tesseract (lang/eng.traineddata.gz), from the Tesseract OCR project, https://github.com/tesseract-ocr
+  (Apache License 2.0), as packaged in @tesseract.js-data/eng 1.0.0 (MIT License), https://github.com/naptha/tessdata.

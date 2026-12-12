@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:coffee-bean-breach-deadline@claimwell
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Settlement claim deadline (Classback)
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: The Coffee Bean & Tea Leaf 2024 data security i
+ ncident settlement.\n\nFile on the official site: https://internationalcof
+ feesettlement.com/\n\nConfirm the date on the official settlement site\; i
+ t can change. Added from Classback\, an independent guide.
+URL:https://internationalcoffeesettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement claim deadline (Classback)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement claim deadline (Classback)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

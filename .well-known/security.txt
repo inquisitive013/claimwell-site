@@ -1,0 +1,5 @@
+Contact: mailto:help@getclassback.com
+Expires: 2027-06-10T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://getclassback.com/.well-known/security.txt
+Policy: https://getclassback.com/about/#security

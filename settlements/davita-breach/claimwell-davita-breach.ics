@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:davita-breach-deadline@claimwell
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Settlement claim deadline (Classback)
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: DaVita ransomware attack (April 2025) settlemen
+ t.\n\nFile on the official site: https://dvacyberattacksettlement.com/\n\n
+ Confirm the date on the official settlement site\; it can change. Added fr
+ om Classback\, an independent guide.
+URL:https://dvacyberattacksettlement.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement claim deadline (Classback)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement claim deadline (Classback)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
