@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "settlement.schema.json",
+  "title": "Classback settlements file",
+  "description": "The one definition of a settlement record. The pipeline validates every record against it before publishing, and the app validates every record it loads. Change it here only; publish copies it next to the data file. Bump schemaVersion for any change an older app can't read (version 3 added paperwork; the website keeps publishing a version 2 copy for apps built before it). Optional fields added after apps were built with version 3 are listed in x-addedAfterLaunch: they don't change the version because real-settlements.json, the list those apps download, never carries them; publish writes them to settlements-extras.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "generated", "settlements"],
+  "properties": {
+    "schemaVersion": { "const": 3 },
+    "generated": { "$ref": "#/$defs/date", "description": "Day the file was published" },
+    "synonyms": {
+      "type": "object",
+      "description": "Search vocabulary: an everyday word or phrase people type, and the words it should also match.",
+      "additionalProperties": { "type": "array", "items": { "type": "string", "minLength": 1, "maxLength": 60 }, "minItems": 1 }
+    },
+    "settlements": { "type": "array", "items": { "$ref": "#/$defs/settlement" } }
+  },
+  "x-reservedReadyKeys": {
+    "pay": "The payment method the person picks on the official form. Always a choice whose options come from paymentMethod. The tracker reads it.",
+    "addresses": "Addresses the claim is about (for example rental units). Templates refer to it as {addresses}."
+  },
+  "x-profileKeys": ["name", "address", "email", "phone"],
+  "x-reviewerOnlyPhrases": ["form not reviewed", "needs review", "reviewer", "todo", "tbd", "lorem ipsum", "fixme", "the notice states", "names no", "not stated"],
+  "x-oldBrowsersNote": "This administrator's claim site rejects older browsers. If you see Unsupported Browser, use Chrome, Edge or Firefox on a computer or Android phone, update your iPhone to iOS 18.5 or later, or mail the paper form.",
+  "x-addedAfterLaunch": {
+    "description": "Optional fields and values added after apps were built with schema version 3 (2026-12-01). Those apps refuse a record that carries any of them, so real-settlements.json (what the website publishes for them, data/v3/ and the version 2 copy) never does: publish drops these settlement fields and ready-field keys, and these payment options from ready choices (keeping at least 'Paper check'), and writes them to settlements-extras.json by settlement id. The full record is the real-settlements.json record with its extras entry applied: copy the entry's fields onto it; under 'ready', set each key's values on the form field with that key, except that 'options' replaces the field's options only while they are exactly 'replaces'.",
+    "settlement": ["searchName", "payoutPlain", "benefit", "filing", "formNotes", "formAlso", "claimUrl", "formPdf", "spanishUrl", "contactUrl", "finalApproval", "caveatUntil", "staleSince", "until", "closedOn", "payoutStatus"],
+    "readyField": ["secret"],
+    "paymentMethod": ["Bank transfer (ACH)", "Physical prepaid card"]
+  },
+  "$defs": {
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "format": "date" },
+    "dateOrNull": { "type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "format": "date" },
+    "httpsUrl": { "type": "string", "maxLength": 300, "pattern": "^https://[A-Za-z0-9-]+(\\.[A-Za-z0-9-]+)+(:\\d+)?([/?#][^\\s<>\"]*)?$" },
+    "hostname": { "type": "string", "maxLength": 253, "pattern": "^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+$", "description": "Exact lowercase host name: no scheme, port, path or wildcard" },
+    "noLinks": {
+      "pattern": "^(?![\\s\\S]*(?:://|[Ww][Ww][Ww]\\.|\\b(?:[Hh][Tt][Tt][Pp][Ss]|[Hh][Tt][Tt][Pp]|[Jj][Aa][Vv][Aa][Ss][Cc][Rr][Ii][Pp][Tt]|[Mm][Aa][Ii][Ll][Tt][Oo]|[Tt][Ee][Ll]):\\S))",
+      "x-patternError": "contains a web link; the app only sends people to the official site (officialUrl and claimHosts)",
+      "description": "Text people see never carries a web link (://, www., http:, https:, javascript:, mailto:, tel:). The pipeline also blocks new phone numbers, email addresses and other sites' names in wording that hasn't been approved in review."
+    },
+    "shortText": { "$ref": "#/$defs/noLinks", "type": "string", "minLength": 1, "maxLength": 120 },
+    "stateCode": { "enum": ["AL","AK","AZ","AR","CA","CO","CT","DE","FL","GA","HI","ID","IL","IN","IA","KS","KY","LA","ME","MD","MA","MI","MN","MS","MO","MT","NE","NV","NH","NJ","NM","NY","NC","ND","OH","OK","OR","PA","RI","SC","SD","TN","TX","UT","VT","VA","WA","WV","WI","WY","DC","PR","GU","VI"] },
+    "paymentMethod": { "enum": ["PayPal", "Venmo", "Zelle", "Virtual prepaid card", "Paper check", "Account credit", "Bank transfer (ACH)", "Physical prepaid card"] },
+    "filing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["online", "login", "mail", "mailOnly", "oldBrowsersBlocked"],
+      "description": "How the official claim form is filed, as the official site says (set in review, never by the model). login: what the online form needs before you can start: nothing, the ID and code from a notice, or an account. oldBrowsersBlocked: the administrator's portal rejects older browsers ('Unsupported Browser'); apps show x-oldBrowsersNote with the claim link.",
+      "properties": {
+        "online": { "type": "boolean" },
+        "login": { "enum": ["none", "notice-id", "account"] },
+        "mail": { "type": "boolean" },
+        "mailOnly": { "type": "boolean" },
+        "oldBrowsersBlocked": { "type": "boolean" }
+      }
+    },
+    "category": { "enum": ["Data breach", "Privacy", "Product", "Fees & billing", "Banking & credit", "Auto", "Insurance", "Housing", "Health care", "Food & drink"] },
+    "topic": {
+      "enum": ["broad", "health", "cars", "money", "shopping", "home", "travel", "tech", "school"],
+      "description": "Everyday topic for the guided check. 'broad' doors are asked to everyone; the rest only if the person picks that topic.",
+      "x-labels": {
+        "broad": "Things lots of people do",
+        "health": "Doctors, hospitals or prescriptions",
+        "cars": "A car or car insurance",
+        "money": "Banks, cards, credit or investing",
+        "shopping": "Things you bought",
+        "home": "Your home: rent, appliances or repairs",
+        "travel": "Travel, tickets or theme parks",
+        "tech": "Phones, apps or games",
+        "school": "A college or university"
+      }
+    },
+    "question": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["q", "ok", "no"],
+      "properties": {
+        "q": { "$ref": "#/$defs/noLinks", "type": "string", "minLength": 5, "maxLength": 240 },
+        "ok": { "enum": ["yes", "no"], "description": "The answer that qualifies" },
+        "no": { "$ref": "#/$defs/noLinks", "type": "string", "minLength": 5, "maxLength": 240, "description": "Why the other answer rules the person out" },
+        "unsure": { "$ref": "#/$defs/noLinks", "type": "string", "maxLength": 300, "description": "How to check" },
+        "sameAsDoor": { "type": "boolean", "description": "true if a yes to the door question already answers this one with the qualifying answer" }
+      }
+    },
+    "door": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["q", "group", "label", "note"],
+      "properties": {
+        "q": { "$ref": "#/$defs/noLinks", "type": "string", "minLength": 5, "maxLength": 200, "description": "One everyday yes/no question" },
+        "group": { "$ref": "#/$defs/topic" },
+        "label": { "$ref": "#/$defs/noLinks", "type": "string", "minLength": 2, "maxLength": 60, "description": "Tap-to-select label" },
+        "note": { "$ref": "#/$defs/noLinks", "type": "string", "minLength": 2, "maxLength": 90, "description": "One-line qualifier under the label" }
+      }
+    },
+    "readyField": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "key", "src", "help"],
+      "properties": {
+        "label": { "$ref": "#/$defs/noLinks", "type": "string", "minLength": 2, "maxLength": 80 },
+        "key": { "type": "string", "pattern": "^[a-z][a-z0-9_]{0,30}$" },
+        "src": { "enum": ["input", "choice"] },
+        "help": { "$ref": "#/$defs/noLinks", "type": "string", "maxLength": 300 },
+        "options": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/paymentMethod" } },
+        "secret": { "type": "boolean", "description": "A PIN, a confirmation code or a card number: apps never keep it after the session and mask it on screen. Set by the pipeline for PIN, confirmation-code and card-number fields, never by the model." }
+      }
+    },
+    "settlement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "short", "caption", "caseNo", "court", "administrator", "officialUrl", "deadline", "fund", "category", "status", "whosIn", "classPeriod", "states", "proof", "proofDetail", "paperwork", "payout", "needs", "questions", "aliases", "verification", "source", "caveat", "effort", "est", "hearing", "ready", "door", "checked"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 60 },
+        "name": { "$ref": "#/$defs/shortText" },
+        "short": { "$ref": "#/$defs/noLinks", "type": "string", "minLength": 2, "maxLength": 32 },
+        "caption": { "$ref": "#/$defs/noLinks", "type": "string", "minLength": 3, "maxLength": 160, "description": "Court case name" },
+        "caseNo": { "$ref": "#/$defs/noLinks", "type": ["string", "null"], "maxLength": 60 },
+        "court": { "$ref": "#/$defs/noLinks", "type": ["string", "null"], "maxLength": 48, "description": "Short form, e.g. 'N.D. Cal.' or 'Placer County Superior Court, Cal.'" },
+        "administrator": { "$ref": "#/$defs/noLinks", "type": ["string", "null"], "maxLength": 80 },
+        "officialUrl": { "anyOf": [{ "$ref": "#/$defs/httpsUrl" }, { "type": "null" }] },
+        "claimHosts": {
+          "type": "array", "minItems": 1, "maxItems": 5, "items": { "$ref": "#/$defs/hostname" },
+          "description": "Other https hosts the official site sends people to for filing (e.g. the administrator's claim form on forms.ksacms.com). Omitted when the form is on the official site itself. They are listed in claimwell-pipeline/seeds.json, taken from the official site's own claim link; the pipeline copies them from there and never from the model. The app's in-app browser opens only the official site's host and these."
+        },
+        "deadline": { "$ref": "#/$defs/dateOrNull", "description": "Claim deadline. Required unless status is auto." },
+        "opens": { "$ref": "#/$defs/date", "description": "Only when status is soon" },
+        "fund": { "$ref": "#/$defs/noLinks", "type": ["string", "null"], "maxLength": 80 },
+        "category": { "$ref": "#/$defs/category" },
+        "status": { "enum": ["open", "soon", "auto", "closed"] },
+        "whosIn": { "type": "array", "minItems": 1, "maxItems": 6, "items": { "$ref": "#/$defs/noLinks", "type": "string", "minLength": 3, "maxLength": 300 } },
+        "classPeriod": { "anyOf": [{ "type": "array", "minItems": 2, "maxItems": 2, "items": { "$ref": "#/$defs/date" } }, { "type": "null" }] },
+        "states": { "anyOf": [{ "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/stateCode" } }, { "type": "null" }] },
+        "proof": { "enum": ["none", "notice_id", "optional", "required", "unconfirmed"] },
+        "proofDetail": { "$ref": "#/$defs/noLinks", "type": "string", "maxLength": 400 },
+        "paperwork": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["level", "docsRaise"],
+          "description": "How much paperwork the basic payment takes, set in review from proof, proofDetail, needs and ready (never from proof alone). easy: no receipts or documents, and nothing to look up beyond your contact details and simple answers. moderate: some details, such as the ID from your notice, a serial number or VIN, an account email, or a model and purchase date; no documents. thorough: receipts or other documents are required. docsRaise: documents can raise the payment (a documented-loss option, more items with receipts). Extraction may propose it; the automated daily review approves it, and a change goes to review.",
+          "properties": {
+            "level": { "enum": ["easy", "moderate", "thorough"] },
+            "docsRaise": { "type": "boolean" }
+          }
+        },
+        "payout": { "$ref": "#/$defs/noLinks", "type": "string", "maxLength": 600 },
+        "needs": { "type": "array", "maxItems": 8, "items": { "$ref": "#/$defs/noLinks", "type": "string", "maxLength": 200 } },
+        "questions": { "type": "array", "maxItems": 4, "items": { "$ref": "#/$defs/question" } },
+        "aliases": { "type": "array", "minItems": 1, "maxItems": 15, "items": { "type": "string", "minLength": 2, "maxLength": 60, "pattern": "^[^A-Z]+$" } },
+        "verification": { "enum": ["official", "partial", "secondary"] },
+        "source": { "$ref": "#/$defs/noLinks", "type": "string", "maxLength": 80 },
+        "caveat": { "$ref": "#/$defs/noLinks", "type": ["string", "null"], "maxLength": 300 },
+        "effort": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["minutes", "docs", "level"],
+          "properties": {
+            "minutes": { "type": "integer", "minimum": 0, "maximum": 120 },
+            "docs": { "$ref": "#/$defs/noLinks", "type": "string", "maxLength": 80 },
+            "level": { "enum": ["none", "easy", "medium", "hard"] }
+          }
+        },
+        "est": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["lo", "hi", "text"],
+          "properties": {
+            "lo": { "type": ["number", "null"], "minimum": 0 },
+            "hi": { "type": ["number", "null"], "minimum": 0 },
+            "text": { "$ref": "#/$defs/noLinks", "type": "string", "maxLength": 80 }
+          }
+        },
+        "hearing": { "$ref": "#/$defs/dateOrNull" },
+        "ready": { "type": "array", "maxItems": 8, "items": { "$ref": "#/$defs/readyField" } },
+        "door": { "$ref": "#/$defs/door" },
+        "checked": { "$ref": "#/$defs/date", "description": "Day the pipeline last re-read this settlement's sources" },
+        "template": { "$ref": "#/$defs/noLinks", "type": "string", "maxLength": 600, "description": "Message the person can send, with {placeholders} from x-profileKeys or this record's ready keys" },
+        "searchName": { "$ref": "#/$defs/noLinks", "type": "string", "minLength": 3, "maxLength": 45, "description": "How people search for it, e.g. 'Kroger pharmacy settlement'. Used for page titles. Set in review." },
+        "payoutPlain": { "$ref": "#/$defs/noLinks", "type": "string", "minLength": 10, "maxLength": 300, "description": "One plain-English sentence about what people may get. Every amount and percentage in it must appear in payout, fund or est (checked by the pipeline); payout keeps the exact wording. Set in review." },
+        "benefit": { "enum": ["cash", "credit", "warranty", "service", "mixed"], "description": "What the open claim gets you: cash, an account credit or voucher, a warranty extension, a service such as a repair, or a mix. Set in review." },
+        "filing": { "$ref": "#/$defs/filing" },
+        "formNotes": { "type": "array", "minItems": 1, "maxItems": 6, "items": { "$ref": "#/$defs/noLinks", "type": "string", "minLength": 5, "maxLength": 240 }, "description": "Short notes shown at the filing hand-off and in 'How to file', in order. Set in review." },
+        "formAlso": { "type": "array", "minItems": 1, "maxItems": 8, "items": { "$ref": "#/$defs/noLinks", "type": "string", "minLength": 3, "maxLength": 120 }, "description": "Other things the official form asks that Classback doesn't prefill, such as opt-in boxes. Set in review." },
+        "claimUrl": { "$ref": "#/$defs/httpsUrl", "description": "The claim form itself. Exact https address on the official site's host or one of claimHosts (checked by the pipeline), listed in claimwell-pipeline/seeds.json from the official site's own link; never from the model." },
+        "formPdf": { "$ref": "#/$defs/httpsUrl", "description": "The paper claim form (PDF). Exact https address on the official site's host or one of claimHosts (checked by the pipeline), listed in claimwell-pipeline/seeds.json from the official site's own link; never from the model." },
+        "spanishUrl": { "$ref": "#/$defs/httpsUrl", "description": "The Spanish notice, claim form or site. Exact https address on the official site's host or one of claimHosts (checked by the pipeline), listed in claimwell-pipeline/seeds.json from the official site's own link; never from the model." },
+        "contactUrl": { "$ref": "#/$defs/httpsUrl", "description": "The administrator's contact page. Exact https address on the official site's host or one of claimHosts (checked by the pipeline), listed in claimwell-pipeline/seeds.json from the official site's own link; never from the model." },
+        "finalApproval": { "$ref": "#/$defs/date", "description": "Day the court gave final approval, when the official site says so" },
+        "caveatUntil": { "$ref": "#/$defs/date", "description": "The caveat stops showing after this day (it describes something dated, such as notices going out)" },
+        "staleSince": { "$ref": "#/$defs/date", "description": "Set by publish only: the record couldn't be re-confirmed since this day (its checked date) and its deadline is near, so it stays listed with a banner instead of being hidden" },
+        "until": { "$ref": "#/$defs/date", "description": "Paid-automatically settlements only: the last day Classback lists it, set in review (a listing date, not a fact from the notice). After it, publish moves the record to settlements-archive.json" },
+        "closedOn": { "$ref": "#/$defs/date", "description": "settlements-archive.json only (status closed): the day claims closed" },
+        "payoutStatus": { "$ref": "#/$defs/noLinks", "type": ["string", "null"], "maxLength": 300, "description": "settlements-archive.json only: where payments stand, from the official site (null until known)" }
+      }
+    }
+  }
+}
