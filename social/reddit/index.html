@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>This week's Reddit post | Classback</title>
+<!-- Published at /social/reddit/ (site.yml). The Classback Team's calendar opens it on Mondays: it reads the week's draft
+     from ../index.json, after that passed its last checks, so the page itself never holds a post. Nothing here posts. -->
+<link rel="stylesheet" href="post.css">
+</head>
+<body>
+<main>
+  <h1>This week's Reddit post</h1>
+  <p id="status" role="status">Loading the post…</p>
+  <div id="ready" hidden>
+    <ol>
+      <li>Press the button. It copies the text and opens Reddit with the title filled in.</li>
+      <li>Paste into the text box, check it, and press submit.</li>
+    </ol>
+    <div class="go">
+      <button id="go" type="button">Copy the text and open Reddit</button>
+      <a id="open" rel="noopener noreferrer">Open Reddit only</a>
+    </div>
+    <h2 id="title"></h2>
+    <textarea id="body" readonly aria-label="The post's text"></textarea>
+  </div>
+  <noscript><p>This page needs JavaScript to load the post.</p></noscript>
+</main>
+<script src="post.js"></script>
+</body>
+</html>

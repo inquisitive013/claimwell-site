@@ -1,0 +1,839 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classback//Settlement dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Class action claim deadlines (Classback)
+X-WR-CALDESC:Claim deadlines listed on Classback. Confirm each date on the 
+ official settlement site.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:equifax-score-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Settlement claim deadline (Classback): Equifax
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Equifax credit scores (2022 coding issue) settl
+ ement.\n\nFile on the official site: https://www.equifaxfaircreditreportin
+ gsettlement.com/\n\nConfirm the date on the official settlement site\; it 
+ can change. Added from Classback\, an independent guide.\n\nOn Classback: 
+ https://getclassback.com/settlements/equifax-score/
+URL:https://www.equifaxfaircreditreportingsettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:sonata-phev-battery-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Settlement claim deadline (Classback): Sonata Plug-In Hybrid
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Hyundai Sonata Plug-In Hybrid battery repair de
+ lays settlement.\n\nFile on the official site: https://www.hvbatteryrepair
+ settlement.com/\n\nConfirm the date on the official settlement site\; it c
+ an change. Added from Classback\, an independent guide.\n\nOn Classback: h
+ ttps://getclassback.com/settlements/sonata-phev-battery/
+URL:https://www.hvbatteryrepairsettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:mixbook-pricing-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Settlement claim deadline (Classback): Mixbook discounts
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Mixbook discount pricing on mixbook.com (CA\, O
+ R\, WA buyers) settlement.\n\nFile on the official site: https://mbpricing
+ settlement.com/\n\nConfirm the date on the official settlement site\; it c
+ an change. Added from Classback\, an independent guide.\n\nOn Classback: h
+ ttps://getclassback.com/settlements/mixbook-pricing/
+URL:https://mbpricingsettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:prime-pixel-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Settlement claim deadline (Classback): Prime Healthcare
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Prime Healthcare website tracking settlement.\n
+ \nFile on the official site: https://phsettlement.com/\n\nConfirm the date
+  on the official settlement site\; it can change. Added from Classback\, a
+ n independent guide.\n\nOn Classback: https://getclassback.com/settlements
+ /prime-pixel/
+URL:https://phsettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:goodrx-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Settlement claim deadline (Classback): GoodRx
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: GoodRx health information privacy settlement.\n
+ \nFile on the official site: https://www.goodrxprivacysettlement.com/\n\nC
+ onfirm the date on the official settlement site\; it can change. Added fro
+ m Classback\, an independent guide.\n\nOn Classback: https://getclassback.
+ com/settlements/goodrx/
+URL:https://www.goodrxprivacysettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:deere-repair-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Settlement claim deadline (Classback): John Deere repairs
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: John Deere farm equipment dealer repairs settle
+ ment.\n\nFile on the official site: https://www.deererepairsettlement.com/
+ \n\nConfirm the date on the official settlement site\; it can change. Adde
+ d from Classback\, an independent guide.\n\nOn Classback: https://getclass
+ back.com/settlements/deere-repair/
+URL:https://www.deererepairsettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:amca-sonic-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Settlement claim deadline (Classback): Sonic Healthcare AMCA breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: AMCA lab billing data breach (Sonic Healthcare\
+ , Clinical Pathology Laboratories\, Austin Pathology) settlement.\n\nFile 
+ on the official site: https://www.amcadatabreachsettlement-saca.com/\n\nCo
+ nfirm the date on the official settlement site\; it can change. Added from
+  Classback\, an independent guide.\n\nOn Classback: https://getclassback.c
+ om/settlements/amca-sonic-breach/
+URL:https://www.amcadatabreachsettlement-saca.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:high5-games-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Settlement claim deadline (Classback): High 5 Casino (WA)
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: High 5 Casino social casino coins (Washington) 
+ settlement.\n\nFile on the official site: https://www.high5lawsuit.com/\n\
+ nConfirm the date on the official settlement site\; it can change. Added f
+ rom Classback\, an independent guide.\n\nOn Classback: https://getclassbac
+ k.com/settlements/high5-games/
+URL:https://www.high5lawsuit.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:riverside-casino-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Settlement claim deadline (Classback): Riverside Casino breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Riverside Resort & Casino data incident (July 2
+ 024) settlement.\n\nFile on the official site: https://riversidedatasettle
+ ment.com/\n\nConfirm the date on the official settlement site\; it can cha
+ nge. Added from Classback\, an independent guide.\n\nOn Classback: https:/
+ /getclassback.com/settlements/riverside-casino-breach/
+URL:https://riversidedatasettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:seatgeek-nevada-fees-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Settlement claim deadline (Classback): SeatGeek Nevada tickets
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: SeatGeek ticket fees for Nevada events settleme
+ nt.\n\nFile on the official site: https://www.seatgeeknevadaclassaction.co
+ m/\n\nConfirm the date on the official settlement site\; it can change. Ad
+ ded from Classback\, an independent guide.\n\nOn Classback: https://getcla
+ ssback.com/settlements/seatgeek-nevada-fees/
+URL:https://www.seatgeeknevadaclassaction.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:red-coats-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Settlement claim deadline (Classback): Red Coats data breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Red Coats\, Inc. May 2025 data incident settlem
+ ent.\n\nFile on the official site: https://redcoatssettlement.com/\n\nConf
+ irm the date on the official settlement site\; it can change. Added from C
+ lassback\, an independent guide.\n\nOn Classback: https://getclassback.com
+ /settlements/red-coats-breach/
+URL:https://redcoatssettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:costa-florida-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Settlement claim deadline (Classback): Costa sunglasses (FL)
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Costa Del Mar sunglasses (Florida) settlement.\
+ n\nFile on the official site: https://costasunglasslitigation.com/\n\nConf
+ irm the date on the official settlement site\; it can change. Added from C
+ lassback\, an independent guide.\n\nOn Classback: https://getclassback.com
+ /settlements/costa-florida/
+URL:https://costasunglasslitigation.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:expressvpn-renewal-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Settlement claim deadline (Classback): ExpressVPN auto-renewal
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: ExpressVPN subscription auto-renewals (Californ
+ ia) settlement.\n\nFile on the official site: https://www.marinvpnsettleme
+ nt.com/\n\nConfirm the date on the official settlement site\; it can chang
+ e. Added from Classback\, an independent guide.\n\nOn Classback: https://g
+ etclassback.com/settlements/expressvpn-renewal/
+URL:https://www.marinvpnsettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:nysid-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Settlement claim deadline (Classback): NYSID data breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: New York School of Interior Design (NYSID) 2023
+  data breach settlement.\n\nFile on the official site: https://nysiddatase
+ ttlement.com/\n\nConfirm the date on the official settlement site\; it can
+  change. Added from Classback\, an independent guide.\n\nOn Classback: htt
+ ps://getclassback.com/settlements/nysid-breach/
+URL:https://nysiddatasettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:lowe-engineers-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Settlement claim deadline (Classback): Lowe Engineers data breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Lowe Engineers data incident (December 2024 cyb
+ erattack) settlement.\n\nFile on the official site: https://lowedataincide
+ nt.com/\n\nConfirm the date on the official settlement site\; it can chang
+ e. Added from Classback\, an independent guide.\n\nOn Classback: https://g
+ etclassback.com/settlements/lowe-engineers-breach/
+URL:https://lowedataincident.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:renkim-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Settlement claim deadline (Classback): Renkim data breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Renkim Corporation data breach (March 2025 cybe
+ rattack) settlement.\n\nFile on the official site: https://renkimdatasettl
+ ement.com/\n\nConfirm the date on the official settlement site\; it can ch
+ ange. Added from Classback\, an independent guide.\n\nOn Classback: https:
+ //getclassback.com/settlements/renkim-breach/
+URL:https://renkimdatasettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:woodloch-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Settlement claim deadline (Classback): Woodloch Pines breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Woodloch Pines resort data breach (May 2024) se
+ ttlement.\n\nFile on the official site: https://www.woodlochsettlement.com
+ /\n\nConfirm the date on the official settlement site\; it can change. Add
+ ed from Classback\, an independent guide.\n\nOn Classback: https://getclas
+ sback.com/settlements/woodloch-breach/
+URL:https://www.woodlochsettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:blue-ridge-water-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Settlement claim deadline (Classback): Blue Ridge Water breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Blue Ridge Rural Water Company data breach (Jul
+ y 2024) settlement.\n\nFile on the official site: https://blueridgedataset
+ tlement.com/\n\nConfirm the date on the official settlement site\; it can 
+ change. Added from Classback\, an independent guide.\n\nOn Classback: http
+ s://getclassback.com/settlements/blue-ridge-water-breach/
+URL:https://blueridgedatasettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:ford-transit-trail-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Settlement claim deadline (Classback): Ford Transit Trail vans
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Ford Transit Trail vans (2023–2024 tire clear
+ ance) settlement.\n\nFile on the official site: https://www.fordtransittra
+ ilsettlement.com/\n\nConfirm the date on the official settlement site\; it
+  can change. Added from Classback\, an independent guide.\n\nOn Classback:
+  https://getclassback.com/settlements/ford-transit-trail/
+URL:https://www.fordtransittrailsettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:case-foods-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Settlement claim deadline (Classback): Case Foods data breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Case Foods October 2024 data breach settlement.
+ \n\nFile on the official site: https://cfisettlement.com/\n\nConfirm the d
+ ate on the official settlement site\; it can change. Added from Classback\
+ , an independent guide.\n\nOn Classback: https://getclassback.com/settleme
+ nts/case-foods-breach/
+URL:https://cfisettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:vida-y-salud-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Settlement claim deadline (Classback): Vida Y Salud data breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Vida Y Salud Health Systems data incident (Octo
+ ber 2025) settlement.\n\nFile on the official site: https://www.vsidatainc
+ ident.com/\n\nConfirm the date on the official settlement site\; it can ch
+ ange. Added from Classback\, an independent guide.\n\nOn Classback: https:
+ //getclassback.com/settlements/vida-y-salud-breach/
+URL:https://www.vsidataincident.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:davita-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Settlement claim deadline (Classback): DaVita
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: DaVita ransomware attack (April 2025) settlemen
+ t.\n\nFile on the official site: https://dvacyberattacksettlement.com/\n\n
+ Confirm the date on the official settlement site\; it can change. Added fr
+ om Classback\, an independent guide.\n\nOn Classback: https://getclassback
+ .com/settlements/davita-breach/
+URL:https://dvacyberattacksettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:kisco-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Settlement claim deadline (Classback): Kisco Senior Living breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Kisco Senior Living data incident (June 2023) s
+ ettlement.\n\nFile on the official site: https://www.kiscosettlement.com/\
+ n\nConfirm the date on the official settlement site\; it can change. Added
+  from Classback\, an independent guide.\n\nOn Classback: https://getclassb
+ ack.com/settlements/kisco-breach/
+URL:https://www.kiscosettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:picis-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Settlement claim deadline (Classback): Picis Medstreaming breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Picis Clinical Solutions (Medstreaming) data br
+ each settlement.\n\nFile on the official site: https://www.pcsdatasettleme
+ nt.com/\n\nConfirm the date on the official settlement site\; it can chang
+ e. Added from Classback\, an independent guide.\n\nOn Classback: https://g
+ etclassback.com/settlements/picis-breach/
+URL:https://www.pcsdatasettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:amex-robocalls-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Settlement claim deadline (Classback): Amex wrong-number calls
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: American Express prerecorded calls to wrong cel
+ l numbers settlement.\n\nFile on the official site: https://amextelephones
+ ettlement.com/\n\nConfirm the date on the official settlement site\; it ca
+ n change. Added from Classback\, an independent guide.\n\nOn Classback: ht
+ tps://getclassback.com/settlements/amex-robocalls/
+URL:https://amextelephonesettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:columbia-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Settlement claim deadline (Classback): Columbia University
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Columbia University data breach (May 2025) sett
+ lement.\n\nFile on the official site: https://columbiauniversitydatasettle
+ ment.com/\n\nConfirm the date on the official settlement site\; it can cha
+ nge. Added from Classback\, an independent guide.\n\nOn Classback: https:/
+ /getclassback.com/settlements/columbia-breach/
+URL:https://columbiauniversitydatasettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:warner-music-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Settlement claim deadline (Classback): Warner Music 2020 breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Warner Music Group online stores card data brea
+ ch (2020) settlement.\n\nFile on the official site: https://www.wmgdataset
+ tlement.com/\n\nConfirm the date on the official settlement site\; it can 
+ change. Added from Classback\, an independent guide.\n\nOn Classback: http
+ s://getclassback.com/settlements/warner-music-breach/
+URL:https://www.wmgdatasettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cornwell-tools-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Settlement claim deadline (Classback): Cornwell Tools data incident
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Cornwell Quality Tools data incident (December 
+ 2024) settlement.\n\nFile on the official site: https://cqtcybersettlement
+ .com/\n\nConfirm the date on the official settlement site\; it can change.
+  Added from Classback\, an independent guide.\n\nOn Classback: https://get
+ classback.com/settlements/cornwell-tools-breach/
+URL:https://cqtcybersettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:gateway-community-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Settlement claim deadline (Classback): Gateway Community Services
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Gateway Community Services data breach (April 2
+ 025) settlement.\n\nFile on the official site: https://gatewaydataincident
+ settlement.com/\n\nConfirm the date on the official settlement site\; it c
+ an change. Added from Classback\, an independent guide.\n\nOn Classback: h
+ ttps://getclassback.com/settlements/gateway-community-breach/
+URL:https://gatewaydataincidentsettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:eyecare-partners-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Settlement claim deadline (Classback): EyeCare Partners breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: EyeCare Partners eye doctor data incident (2024
+ –2025) settlement.\n\nFile on the official site: https://www.eyecarepart
+ nerssettlement.com/\n\nConfirm the date on the official settlement site\; 
+ it can change. Added from Classback\, an independent guide.\n\nOn Classbac
+ k: https://getclassback.com/settlements/eyecare-partners-breach/
+URL:https://www.eyecarepartnerssettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:pohns-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Settlement claim deadline (Classback): POHNS data breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Pediatric Otolaryngology Head & Neck Surgery As
+ sociates data incident (February 2025) settlement.\n\nFile on the official
+  site: https://www.pohnssettlement.com/\n\nConfirm the date on the officia
+ l settlement site\; it can change. Added from Classback\, an independent g
+ uide.\n\nOn Classback: https://getclassback.com/settlements/pohns-breach/
+URL:https://www.pohnssettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:lakeside-pediatric-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Settlement claim deadline (Classback): Lakeside Pediatric breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Lakeside Pediatric & Adolescent Medicine data b
+ reach (Idaho\, October 2024) settlement.\n\nFile on the official site: htt
+ ps://www.lakesidesettlement.com/\n\nConfirm the date on the official settl
+ ement site\; it can change. Added from Classback\, an independent guide.\n
+ \nOn Classback: https://getclassback.com/settlements/lakeside-pediatric-br
+ each/
+URL:https://www.lakesidesettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:allstate-arizona-depreciation-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Settlement claim deadline (Classback): Allstate Arizona depreciatio
+ n
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Allstate Arizona labor depreciation settlement.
+ \n\nFile on the official site: https://www.hernandezdepreciationsettlement
+ .com/\n\nConfirm the date on the official settlement site\; it can change.
+  Added from Classback\, an independent guide.\n\nOn Classback: https://get
+ classback.com/settlements/allstate-arizona-depreciation/
+URL:https://www.hernandezdepreciationsettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:realpage-renters-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Settlement claim deadline (Classback): Apartment renters (RealPage)
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Apartment rents and RealPage pricing software s
+ ettlement.\n\nFile on the official site: https://www.realpagerentalsettlem
+ ent.com/\n\nConfirm the date on the official settlement site\; it can chan
+ ge. Added from Classback\, an independent guide.\n\nOn Classback: https://
+ getclassback.com/settlements/realpage-renters/
+URL:https://www.realpagerentalsettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:dothouse-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Settlement claim deadline (Classback): DotHouse Health breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: DotHouse Health patient data incident (2022) se
+ ttlement.\n\nFile on the official site: https://www.dothousedatasettlement
+ .com/\n\nConfirm the date on the official settlement site\; it can change.
+  Added from Classback\, an independent guide.\n\nOn Classback: https://get
+ classback.com/settlements/dothouse-breach/
+URL:https://www.dothousedatasettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:bigfork-valley-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Settlement claim deadline (Classback): Bigfork Valley Hospital
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Bigfork Valley Hospital data breach (November 2
+ 024) settlement.\n\nFile on the official site: https://bigforkvalleydatase
+ ttlement.com/\n\nConfirm the date on the official settlement site\; it can
+  change. Added from Classback\, an independent guide.\n\nOn Classback: htt
+ ps://getclassback.com/settlements/bigfork-valley-breach/
+URL:https://bigforkvalleydatasettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:johnson-controls-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Settlement claim deadline (Classback): Johnson Controls data breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Johnson Controls 2023 data incident settlement.
+ \n\nFile on the official site: https://www.johnsoncontrolsdatasettlement.c
+ om/\n\nConfirm the date on the official settlement site\; it can change. A
+ dded from Classback\, an independent guide.\n\nOn Classback: https://getcl
+ assback.com/settlements/johnson-controls-breach/
+URL:https://www.johnsoncontrolsdatasettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:methodist-homes-al-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Settlement claim deadline (Classback): Methodist Home Care data bre
+ ach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Methodist Home Care data security incidents (20
+ 24–2025) settlement.\n\nFile on the official site: https://www.methodist
+ datasettlement.com/\n\nConfirm the date on the official settlement site\; 
+ it can change. Added from Classback\, an independent guide.\n\nOn Classbac
+ k: https://getclassback.com/settlements/methodist-homes-al-breach/
+URL:https://www.methodistdatasettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:quatrro-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Settlement claim deadline (Classback): Quatrro data breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Quatrro Business Support Services data breach (
+ November 2025) settlement.\n\nFile on the official site: https://www.quatr
+ rodatasettlement.com/\n\nConfirm the date on the official settlement site\
+ ; it can change. Added from Classback\, an independent guide.\n\nOn Classb
+ ack: https://getclassback.com/settlements/quatrro-breach/
+URL:https://www.quatrrodatasettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:winix-hepa-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Settlement claim deadline (Classback): Winix air purifiers
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Winix True HEPA air purifiers and filters settl
+ ement.\n\nFile on the official site: https://hepaairfiltersettlement.com/\
+ n\nConfirm the date on the official settlement site\; it can change. Added
+  from Classback\, an independent guide.\n\nOn Classback: https://getclassb
+ ack.com/settlements/winix-hepa/
+URL:https://hepaairfiltersettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:progressive-co-total-loss-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Settlement claim deadline (Classback): Progressive (Colorado)
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Progressive total-loss payouts (Colorado) settl
+ ement.\n\nFile on the official site: https://www.cototallossclaim.com/\n\n
+ Confirm the date on the official settlement site\; it can change. Added fr
+ om Classback\, an independent guide.\n\nOn Classback: https://getclassback
+ .com/settlements/progressive-co-total-loss/
+URL:https://www.cototallossclaim.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:bigelow-tea-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Settlement claim deadline (Classback): Bigelow Tea (CA)
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Bigelow Tea "Manufactured in the USA" label (Ca
+ lifornia) settlement.\n\nFile on the official site: https://www.teaclassac
+ tion.com/\n\nConfirm the date on the official settlement site\; it can cha
+ nge. Added from Classback\, an independent guide.\n\nOn Classback: https:/
+ /getclassback.com/settlements/bigelow-tea/
+URL:https://www.teaclassaction.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:millcreek-pediatrics-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Settlement claim deadline (Classback): Millcreek Pediatrics breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Millcreek Pediatrics patient data breach (Febru
+ ary 2025) settlement.\n\nFile on the official site: https://millcreekdatas
+ ettlement.com/\n\nConfirm the date on the official settlement site\; it ca
+ n change. Added from Classback\, an independent guide.\n\nOn Classback: ht
+ tps://getclassback.com/settlements/millcreek-pediatrics-breach/
+URL:https://millcreekdatasettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:atm-surcharge-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Settlement claim deadline (Classback): Nonbank ATM fees
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: ATM surcharges at nonbank ATMs (Visa and Master
+ card) settlement.\n\nFile on the official site: https://www.nonbankatmsurc
+ hargesettlement.com/\n\nConfirm the date on the official settlement site\;
+  it can change. Added from Classback\, an independent guide.\n\nOn Classba
+ ck: https://getclassback.com/settlements/atm-surcharge/
+URL:https://www.nonbankatmsurchargesettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:coffee-bean-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Settlement claim deadline (Classback): Coffee Bean & Tea Leaf data
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: The Coffee Bean & Tea Leaf 2024 data security i
+ ncident settlement.\n\nFile on the official site: https://internationalcof
+ feesettlement.com/\n\nConfirm the date on the official settlement site\; i
+ t can change. Added from Classback\, an independent guide.\n\nOn Classback
+ : https://getclassback.com/settlements/coffee-bean-breach/
+URL:https://internationalcoffeesettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:essex-security-deposit-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Settlement claim deadline (Classback): Essex security deposits
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Essex apartment security deposits (California) 
+ settlement.\n\nFile on the official site: https://www.essexsettlement.com/
+ \n\nConfirm the date on the official settlement site\; it can change. Adde
+ d from Classback\, an independent guide.\n\nOn Classback: https://getclass
+ back.com/settlements/essex-security-deposit/
+URL:https://www.essexsettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-holdings-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Settlement claim deadline (Classback): Heritage Holdings breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Heritage Holdings L.P. data breach (September 2
+ 025) settlement.\n\nFile on the official site: https://hhdatasettlement.co
+ m/\n\nConfirm the date on the official settlement site\; it can change. Ad
+ ded from Classback\, an independent guide.\n\nOn Classback: https://getcla
+ ssback.com/settlements/heritage-holdings-breach/
+URL:https://hhdatasettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:vanilla-gift-card-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Settlement claim deadline (Classback): Vanilla gift cards (CA)
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Vanilla gift card balance losses (California) s
+ ettlement.\n\nFile on the official site: https://www.cagiftcardsettlement.
+ com/\n\nConfirm the date on the official settlement site\; it can change. 
+ Added from Classback\, an independent guide.\n\nOn Classback: https://getc
+ lassback.com/settlements/vanilla-gift-card/
+URL:https://www.cagiftcardsettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:elanco-flea-tick-opens@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Settlement claim form opens by this date (Classback): K9 Advantix /
+  Advantage II
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim form opens by this date: K9 Advantix II and Advantage II 
+ flea and tick prices settlement.\n\nConfirm the date on the official settl
+ ement site\; it can change. Added from Classback\, an independent guide.\n
+ \nOn Classback: https://getclassback.com/settlements/elanco-flea-tick/
+END:VEVENT
+BEGIN:VEVENT
+UID:elanco-flea-tick-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Settlement claim deadline (Classback): K9 Advantix / Advantage II
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: K9 Advantix II and Advantage II flea and tick p
+ rices settlement.\n\nConfirm the date on the official settlement site\; it
+  can change. Added from Classback\, an independent guide.\n\nOn Classback:
+  https://getclassback.com/settlements/elanco-flea-tick/
+END:VEVENT
+BEGIN:VEVENT
+UID:generic-drugs-ag-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Settlement claim deadline (Classback): Generic drugs (state AGs)
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Generic prescription drug prices (state attorne
+ ys general consumer program) settlement.\n\nFile on the official site: htt
+ ps://www.aggenericdrugs.com/\n\nConfirm the date on the official settlemen
+ t site\; it can change. Added from Classback\, an independent guide.\n\nOn
+  Classback: https://getclassback.com/settlements/generic-drugs-ag/
+URL:https://www.aggenericdrugs.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:colibri-vppa-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Settlement claim deadline (Classback): Colibri Group courses
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Colibri Group online course websites video priv
+ acy (McKissock\, Elite Learning\, Colibri Real Estate) settlement.\n\nFile
+  on the official site: https://www.cgvppaclassactionsettlement.com/\n\nCon
+ firm the date on the official settlement site\; it can change. Added from 
+ Classback\, an independent guide.\n\nOn Classback: https://getclassback.co
+ m/settlements/colibri-vppa/
+URL:https://www.cgvppaclassactionsettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:tenet-pixel-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Settlement claim deadline (Classback): Tenet Healthcare
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Tenet Healthcare website tracking settlement.\n
+ \nFile on the official site: https://tenetpixelsettlement.com/\n\nConfirm 
+ the date on the official settlement site\; it can change. Added from Class
+ back\, an independent guide.\n\nOn Classback: https://getclassback.com/set
+ tlements/tenet-pixel/
+URL:https://tenetpixelsettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:crestwyn-breach-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Settlement claim deadline (Classback): Crestwyn data breach
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Crestwyn Behavioral Health data breach (January
+  2024) settlement.\n\nFile on the official site: https://crestwyndatasettl
+ ement.com/\n\nConfirm the date on the official settlement site\; it can ch
+ ange. Added from Classback\, an independent guide.\n\nOn Classback: https:
+ //getclassback.com/settlements/crestwyn-breach/
+URL:https://crestwyndatasettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:hyundai-kia-acu-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Settlement claim deadline (Classback): Hyundai / Kia airbags
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Hyundai and Kia airbag control units settlement
+ .\n\nFile on the official site: https://www.acusettlement.com/hyundaikia\n
+ \nConfirm the date on the official settlement site\; it can change. Added 
+ from Classback\, an independent guide.\n\nOn Classback: https://getclassba
+ ck.com/settlements/hyundai-kia-acu/
+URL:https://www.acusettlement.com/hyundaikia
+END:VEVENT
+BEGIN:VEVENT
+UID:power-grout-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Settlement claim deadline (Classback): TEC Power Grout
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: TEC Power Grout tile grout (H.B. Fuller) settle
+ ment.\n\nFile on the official site: https://www.powergroutsettlement.com/\
+ n\nConfirm the date on the official settlement site\; it can change. Added
+  from Classback\, an independent guide.\n\nOn Classback: https://getclassb
+ ack.com/settlements/power-grout/
+URL:https://www.powergroutsettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:natera-billing-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Settlement claim deadline (Classback): Natera genetic tests
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Natera Panorama and Horizon genetic test billin
+ g settlement.\n\nFile on the official site: https://www.geneticscreeningte
+ stsettlement.com/\n\nConfirm the date on the official settlement site\; it
+  can change. Added from Classback\, an independent guide.\n\nOn Classback:
+  https://getclassback.com/settlements/natera-billing/
+URL:https://www.geneticscreeningtestsettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:keurig-k-supreme-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Settlement claim deadline (Classback): Keurig K-Supreme brewers
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Keurig K-Supreme coffee makers (power loss duri
+ ng descaling) settlement.\n\nFile on the official site: https://www.ksupre
+ mesettlement.com/\n\nConfirm the date on the official settlement site\; it
+  can change. Added from Classback\, an independent guide.\n\nOn Classback:
+  https://getclassback.com/settlements/keurig-k-supreme/
+URL:https://www.ksupremesettlement.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:toyota-acu-deadline@feed.claimwell
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20281211
+DTEND;VALUE=DATE:20281212
+SUMMARY:Settlement claim deadline (Classback): Toyota airbag control units
+TRANSP:TRANSPARENT
+DESCRIPTION:Claim deadline: Toyota airbag control units (Corolla\, Avalon\,
+  Tacoma\, Tundra\, Sequoia) settlement.\n\nFile on the official site: http
+ s://www.airbagcontrolunitsettlement.com/\n\nConfirm the date on the offici
+ al settlement site\; it can change. Added from Classback\, an independent 
+ guide.\n\nOn Classback: https://getclassback.com/settlements/toyota-acu/
+URL:https://www.airbagcontrolunitsettlement.com/
+END:VEVENT
+END:VCALENDAR
