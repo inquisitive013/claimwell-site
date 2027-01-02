@@ -1,0 +1,31 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "F82V4P432D.com.vaulith.classback"
+        ],
+        "components": [
+          {
+            "/": "/settlements/*.ics",
+            "exclude": true,
+            "comment": "calendar files open in the browser"
+          },
+          {
+            "/": "/settlements/*/",
+            "comment": "a settlement's page"
+          },
+          {
+            "/": "/settlements/",
+            "comment": "the list"
+          }
+        ],
+        "paths": [
+          "NOT /settlements/*.ics",
+          "/settlements/*/",
+          "/settlements/"
+        ]
+      }
+    ]
+  }
+}

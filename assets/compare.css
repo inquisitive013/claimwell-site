@@ -1,0 +1,14 @@
+.vs { display: grid; gap: 28px clamp(28px, 5vw, 72px); align-items: center; padding: clamp(24px, 4.5vw, 56px); border-radius: var(--r-5); background: var(--sunk); border: 1px solid transparent; }
+.vs h2 { font-size: clamp(30px, 4.2vw, 52px); letter-spacing: -0.04em; line-height: 1.04; } .vs h2 em { display: block; color: var(--accent-text); }
+.vs p { margin: 16px 0 6px; max-width: 48ch; color: var(--muted); font-size: 17px; }
+.vs-p { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.vs-p li { container-type: inline-size; display: grid; align-content: space-between; gap: 10px; min-width: 0; padding: clamp(16px, 2.2vw, 28px); border-radius: var(--r-4); background: var(--bg); border: 1px solid transparent; }
+.vs-p span { font-weight: 600; font-size: 15px; line-height: 1.3; }
+.vs-p b { font-size: 28px; font-size: clamp(24px, 30cqi, 60px); line-height: 1; font-weight: 700; letter-spacing: -0.045em; font-variant-numeric: tabular-nums; }
+.vs-p small { font-size: 14px; line-height: 1.35; color: var(--muted); }
+.vs-p .us { background: var(--accent-soft); } .vs-p .us b, .vs-p .us small { color: var(--accent-on-soft); }
+@media (min-width: 961px) { .vs { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); } }
+.vs-h1 em { display: block; } .vs-main { padding-top: 24px; } .vs-main > .h-app { margin: 0 0 32px; } .vs-main > .vs-p { max-width: 860px; margin: 0 0 32px; } .vs-main > .vs-p li:not(.us) { background: var(--sunk); } .vs-main .vs-w { margin: 0; } .vs-main .vs-w h2:first-child { margin-top: 0; }
+.vs-t { table-layout: fixed; } .vs-t thead td { width: 26%; border: 0; }
+@media (max-width: 359px) { .vs-p { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .vs-t thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .vs-t, .vs-t caption, .vs-t tbody, .vs-t tr, .vs-t th, .vs-t td { display: block; } .vs-t tbody tr { padding: 14px 0; border-top: 1px solid var(--line-soft); } .vs-t tbody th[scope=row], .vs-t tbody td { width: auto; padding: 0; border: 0; } .vs-t tbody th { margin-bottom: 6px; font-size: 16px; } .vs-t td + td { margin-top: 6px; } .vs-t td::before { content: attr(data-l) ": "; font-weight: 600; } }
